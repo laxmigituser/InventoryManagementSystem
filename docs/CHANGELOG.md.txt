@@ -53,5 +53,10 @@ Added:
 Changed:
 Search API now uses ProductSearchRequest DTO.
 
+## Lesson 30
+Added
+- Category Entity
+- Product-Category Relationship
+
 
 

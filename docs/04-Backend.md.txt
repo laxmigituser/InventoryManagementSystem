@@ -284,3 +284,11 @@ Benefits:
 - Easier extension
 - Better readability
 
+## Lesson 30 – Category Entity
+Created Category entity.
+Implemented:
+- OneToMany
+- ManyToOne
+- Foreign Key relationship
+- Lazy Loading
+

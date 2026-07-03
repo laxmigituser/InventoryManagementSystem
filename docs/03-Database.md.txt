@@ -82,3 +82,18 @@ Columns:
 - description
 - price
 - quantity
+
+# Database Schema
+
+## Category
+
+| Column | Type |
+|---------|------|
+| id | BIGINT |
+| name | VARCHAR |
+| description | VARCHAR |
+
+## Product
+Added:
+category_id (FK)
+

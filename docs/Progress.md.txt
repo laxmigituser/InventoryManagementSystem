@@ -200,5 +200,12 @@ Completed:
 - ProductSearchRequest DTO
 Backend Progress: 95%
 
+## Lesson 30
+Completed
+- Category Entity
+- Entity Relationships
+- Foreign Keys
+Backend Progress: 96%
+
 
 

@@ -71,6 +71,9 @@ Options:
 ## Predicate : A condition used to filter database records.
 ## Specification Chaining : Combining multiple Specifications using `and()` or `or()` to build dynamic queries.
 ## Request DTO : An object that groups incoming API parameters into a single class, improving readability, validation, and maintainability.
+## Owning Side : The entity that contains the foreign key.
+## mappedBy : Indicates that the relationship is managed by the other entity.
+## Lazy Loading : Related entities are loaded only when accessed.
 
 
 
