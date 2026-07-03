@@ -177,5 +177,23 @@ Completed:
 - Search + Pagination + Sorting
 Backend Progress: 87%
 
+## Lesson 26 : Completed:
+- Price range filtering
+Backend Progress: 90%
+
+## Lesson 27
+Completed:
+- Introduced JPA Specifications
+- Created ProductSpecification
+- Added dynamic query building foundation
+Backend Progress: 92%
+
+## Lesson 28
+Completed:
+- Dynamic Specifications
+- Quantity filtering
+- Multi-filter search
+Backend Progress: 94%
+
 
 

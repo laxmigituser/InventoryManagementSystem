@@ -112,5 +112,26 @@ sortBy
 direction
 keyword
 
+### Price Filter
+GET /api/v1/products
+Optional Parameters:
+minPrice
+maxPrice
+
+### Product Search API
+GET /api/v1/products
+Optional Query Parameters:
+- keyword
+- minPrice
+- maxPrice
+- minQuantity
+- maxQuantity
+- page
+- size
+- sortBy
+- direction
+
+
+
 
 

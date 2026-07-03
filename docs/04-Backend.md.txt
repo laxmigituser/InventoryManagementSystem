@@ -250,3 +250,29 @@ Features:
 - Works with pagination
 - Works with sorting
 
+## Lesson 26 - Price Range Filter
+Implemented filtering by product price using Spring Data JPA.
+Endpoint examples: GET /api/v1/products?minPrice=1000&maxPrice=5000
+
+## Lesson 27 - JPA Specifications
+Introduced the Specification Pattern for dynamic query construction.
+Implemented:
+- Name specification
+- Price specification
+Repository now extends JpaSpecificationExecutor.
+
+### Lesson 27 (Updated)
+- Migrated product search from derived query methods to JPA Specifications.
+- Updated ProductService to use `Specification<Product>`.
+- Removed custom repository search methods.
+- ProductRepository now uses `JpaSpecificationExecutor`.
+
+## Lesson 28 - Dynamic Specifications
+Implemented dynamic product filtering using JPA Specifications.
+Supported filters:
+- Product name
+- Price range
+- Minimum quantity
+- Maximum quantity
+All filters work together with pagination and sorting.
+

@@ -122,3 +122,25 @@ Topics:
 - IgnoreCase
 - Optional Request Parameters
 
+## Lesson 26
+Topics:
+- Between
+- BigDecimal
+- Price Filtering
+
+## Lesson 27
+Topics:
+- Specification Pattern
+- Criteria API
+- JpaSpecificationExecutor
+- Dynamic Queries
+
+## Lesson 28
+Topics:
+- Dynamic Specifications
+- Predicate Chaining
+- Optional Filters
+- Enterprise Search APIs
+
+
+

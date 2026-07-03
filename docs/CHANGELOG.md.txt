@@ -31,3 +31,23 @@ Added:
 - Product search endpoint
 - Case-insensitive partial search
 
+## Lesson 26
+Added:
+- Price range filtering
+
+## Lesson 27
+Added:
+- ProductSpecification
+- JpaSpecificationExecutor support
+
+### Lesson 27 Fix
+- Refactored ProductService to use Specification-based search.
+- Removed dependency on derived query methods.
+
+## Lesson 28
+Added:
+- Quantity-based Specifications
+- Multi-filter dynamic search
+
+
+

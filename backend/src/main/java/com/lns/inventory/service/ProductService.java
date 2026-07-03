@@ -11,7 +11,10 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
+import java.math.BigDecimal;
 import java.util.List;
+import com.lns.inventory.specification.ProductSpecification;
+import org.springframework.data.jpa.domain.Specification;
 
 @Service
 public class ProductService {
@@ -66,17 +69,33 @@ public class ProductService {
             int size,
             String sortBy,
             String direction,
-            String keyword) {
+            String keyword,
+            BigDecimal minPrice,
+            BigDecimal maxPrice,
+            Integer minQuantity,
+            Integer maxQuantity) {
         Sort sort = direction.equalsIgnoreCase("desc")
                 ? Sort.by(sortBy).descending()
                 : Sort.by(sortBy).ascending();
         Pageable pageable = PageRequest.of(page, size, sort);
-        Page<Product> productPage;
-        if (keyword == null || keyword.isBlank()) {
-            productPage = productRepository.findAll(pageable);
-        } else {
-            productPage = productRepository.findByNameContainingIgnoreCase(keyword, pageable);
+        Specification<Product> specification = Specification.unrestricted();
+        if (keyword != null && !keyword.isBlank()) {
+            specification = specification.and(
+                    ProductSpecification.hasName(keyword));
         }
-        return productPage.map(ProductMapper::toResponseDTO);
+        if (minPrice != null && maxPrice != null) {
+            specification = specification.and(
+                    ProductSpecification.hasPriceBetween(minPrice, maxPrice));
+        }
+        if (minQuantity != null) {
+            specification = specification.and(
+                    ProductSpecification.hasMinimumQuantity(minQuantity));
+        }
+        if (maxQuantity != null) {
+            specification = specification.and(
+                    ProductSpecification.hasMaximumQuantity(maxQuantity));
+        }
+        Page<Product> products = productRepository.findAll(specification, pageable);
+        return products.map(ProductMapper::toResponseDTO);
     }
 }

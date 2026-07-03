@@ -63,6 +63,13 @@ Options:
 ## Derived Query Method : A Spring Data JPA feature where queries are generated automatically from repository method names.
 ## Containing : Generates a SQL LIKE '%value%' condition.
 ## IgnoreCase : Makes string comparisons case-insensitive.
+## Between : Spring Data JPA keyword that generates a SQL BETWEEN clause.
+## BigDecimal : Java class used for precise decimal arithmetic, commonly used for currency.
+## Specification : A reusable query component that represents a single filtering condition.
+## CriteriaBuilder : Spring/JPA API used to build SQL queries programmatically.
+## JpaSpecificationExecutor : Repository extension that allows executing Specification-based queries.
+## Predicate : A condition used to filter database records.
+## Specification Chaining : Combining multiple Specifications using `and()` or `or()` to build dynamic queries.
 
 
 

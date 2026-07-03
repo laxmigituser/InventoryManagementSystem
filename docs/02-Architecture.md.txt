@@ -1,10 +1,7 @@
 # Software Architecture
 
-## Overview
+## Overview : The Inventory Management System follows a three-tier architecture.
 
-The Inventory Management System follows a three-tier architecture.
-
-```
 +----------------------+
 |      Frontend        |
 | React + Material UI  |
@@ -23,101 +20,59 @@ The Inventory Management System follows a three-tier architecture.
 |      PostgreSQL      |
 |      Database        |
 +----------------------+
-```
 
 ---
 
 ## Responsibilities
 
-### Frontend
-
-Responsible for:
-
+### Frontend Responsible for:
 - Displaying screens
 - Capturing user input
 - Calling backend APIs
 - Showing results
-
 The frontend never talks directly to the database.
 
----
-
-### Backend
-
-Responsible for:
-
+### Backend Responsible for:
 - Business logic
 - Validation
 - Authentication
 - Authorization
 - Database operations
 
----
-
-### Database
-
-Responsible for:
-
+### Database Responsible for:
 - Storing application data
 - Maintaining relationships
 - Ensuring data integrity
 
----
-
 ## Request Flow
 
-```
 User
-
 ↓
-
 React UI
-
 ↓
-
 HTTP Request
-
 ↓
-
 Spring Boot Controller
-
 ↓
-
 Service Layer
-
 ↓
-
 Repository Layer
-
 ↓
-
 PostgreSQL
-
 ↓
-
 Repository
-
 ↓
-
 Service
-
 ↓
-
 Controller
-
 ↓
-
 JSON Response
-
 ↓
-
 React UI
-
 ↓
-
 User
-```
 
+```
 Client
 ↓
 Controller
