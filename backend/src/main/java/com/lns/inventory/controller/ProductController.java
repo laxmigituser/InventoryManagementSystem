@@ -1,17 +1,13 @@
 package com.lns.inventory.controller;
 
-import com.lns.inventory.dto.ProductRequestDTO;
-import com.lns.inventory.dto.ProductResponseDTO;
+import com.lns.inventory.dto.request.ProductRequestDTO;
+import com.lns.inventory.dto.response.ProductResponseDTO;
 import com.lns.inventory.dto.request.ProductSearchRequest;
-import com.lns.inventory.entity.Product;
 import com.lns.inventory.service.ProductService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.HttpStatus;
 
-import java.math.BigDecimal;
-import java.util.List;
-import java.util.Optional;
 import org.springframework.data.domain.Page;
 @RestController
 @RequestMapping("/api/v1/products")

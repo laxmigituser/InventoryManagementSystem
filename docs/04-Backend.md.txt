@@ -292,3 +292,14 @@ Implemented:
 - Foreign Key relationship
 - Lazy Loading
 
+## Lesson 31 - Category CRUD
+Implemented:
+- Category CRUD APIs
+- Category DTOs
+- Category Mapper
+- Duplicate category validation
+- Category-specific exceptions
+
+
+
+

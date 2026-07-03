@@ -155,5 +155,11 @@ Topics
 - Lazy Loading
 - Foreign Keys
 
+## Lesson 31
+Topics:
+- CRUD Module Design
+- Duplicate Validation
+- Entity-specific Exceptions
+
 
 

@@ -58,5 +58,13 @@ Added
 - Category Entity
 - Product-Category Relationship
 
+## Lesson 31
+Added:
+- Category CRUD
+- Category DTOs
+- Category Mapper
+- Category Controller
+- Category Service
+
 
 

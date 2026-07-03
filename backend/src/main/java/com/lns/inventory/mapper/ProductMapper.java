@@ -1,7 +1,7 @@
 package com.lns.inventory.mapper;
 
-import com.lns.inventory.dto.ProductRequestDTO;
-import com.lns.inventory.dto.ProductResponseDTO;
+import com.lns.inventory.dto.request.ProductRequestDTO;
+import com.lns.inventory.dto.response.ProductResponseDTO;
 import com.lns.inventory.entity.Product;
 
 public class ProductMapper {

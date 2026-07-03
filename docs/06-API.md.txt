@@ -131,6 +131,13 @@ Optional Query Parameters:
 - sortBy
 - direction
 
+### Category APIs
+POST   /api/v1/categories
+GET    /api/v1/categories
+GET    /api/v1/categories/{id}
+PUT    /api/v1/categories/{id}
+DELETE /api/v1/categories/{id}
+
 
 
 

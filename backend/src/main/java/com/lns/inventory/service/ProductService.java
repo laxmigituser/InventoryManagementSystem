@@ -1,7 +1,7 @@
 package com.lns.inventory.service;
 
-import com.lns.inventory.dto.ProductRequestDTO;
-import com.lns.inventory.dto.ProductResponseDTO;
+import com.lns.inventory.dto.request.ProductRequestDTO;
+import com.lns.inventory.dto.response.ProductResponseDTO;
 import com.lns.inventory.dto.request.ProductSearchRequest;
 import com.lns.inventory.entity.Product;
 import com.lns.inventory.exception.ProductNotFoundException;
@@ -12,7 +12,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
-import java.math.BigDecimal;
+
 import java.util.List;
 import com.lns.inventory.specification.ProductSpecification;
 import org.springframework.data.jpa.domain.Specification;
