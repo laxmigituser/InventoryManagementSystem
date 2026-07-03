@@ -2,6 +2,7 @@ package com.lns.inventory.service;
 
 import com.lns.inventory.dto.ProductRequestDTO;
 import com.lns.inventory.dto.ProductResponseDTO;
+import com.lns.inventory.dto.request.ProductSearchRequest;
 import com.lns.inventory.entity.Product;
 import com.lns.inventory.exception.ProductNotFoundException;
 import com.lns.inventory.mapper.ProductMapper;
@@ -64,38 +65,31 @@ public class ProductService {
         productRepository.delete(product);
     }
 
-    public Page<ProductResponseDTO> getProducts(
-            int page,
-            int size,
-            String sortBy,
-            String direction,
-            String keyword,
-            BigDecimal minPrice,
-            BigDecimal maxPrice,
-            Integer minQuantity,
-            Integer maxQuantity) {
-        Sort sort = direction.equalsIgnoreCase("desc")
-                ? Sort.by(sortBy).descending()
-                : Sort.by(sortBy).ascending();
-        Pageable pageable = PageRequest.of(page, size, sort);
+    public Page<ProductResponseDTO> getProducts(ProductSearchRequest request) {
+        Sort sort = request.getDirection().equalsIgnoreCase("desc")
+                ? Sort.by(request.getSortBy()).descending()
+                : Sort.by(request.getSortBy()).ascending();
+        Pageable pageable = PageRequest.of(request.getPage(), request.getSize(), sort);
         Specification<Product> specification = Specification.unrestricted();
-        if (keyword != null && !keyword.isBlank()) {
-            specification = specification.and(
-                    ProductSpecification.hasName(keyword));
+        if (request.getKeyword() != null && !request.getKeyword().isBlank()) {
+            specification = specification.and(ProductSpecification.hasName(request.getKeyword()));
         }
-        if (minPrice != null && maxPrice != null) {
-            specification = specification.and(
-                    ProductSpecification.hasPriceBetween(minPrice, maxPrice));
+        if (request.getMinPrice() != null && request.getMaxPrice() != null) {
+            specification = specification.and(ProductSpecification.hasPriceBetween(
+                            request.getMinPrice(),
+                            request.getMaxPrice()));
         }
-        if (minQuantity != null) {
+        if (request.getMinQuantity() != null) {
             specification = specification.and(
-                    ProductSpecification.hasMinimumQuantity(minQuantity));
+                    ProductSpecification.hasMinimumQuantity(request.getMinQuantity()));
         }
-        if (maxQuantity != null) {
+        if (request.getMaxQuantity() != null) {
             specification = specification.and(
-                    ProductSpecification.hasMaximumQuantity(maxQuantity));
+                    ProductSpecification.hasMaximumQuantity(request.getMaxQuantity()));
         }
-        Page<Product> products = productRepository.findAll(specification, pageable);
-        return products.map(ProductMapper::toResponseDTO);
+        return productRepository
+                .findAll(specification, pageable)
+                .map(ProductMapper::toResponseDTO);
+
     }
 }

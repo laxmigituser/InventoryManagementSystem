@@ -49,5 +49,9 @@ Added:
 - Quantity-based Specifications
 - Multi-filter dynamic search
 
+## Lesson 29
+Changed:
+Search API now uses ProductSearchRequest DTO.
+
 
 

@@ -142,5 +142,11 @@ Topics:
 - Optional Filters
 - Enterprise Search APIs
 
+## Lesson 29
+Topics:
+- Request DTO
+- Automatic Spring Binding
+- Cleaner Controllers
+
 
 

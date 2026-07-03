@@ -195,5 +195,10 @@ Completed:
 - Multi-filter search
 Backend Progress: 94%
 
+## Lesson 29
+Completed:
+- ProductSearchRequest DTO
+Backend Progress: 95%
+
 
 

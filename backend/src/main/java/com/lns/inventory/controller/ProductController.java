@@ -2,6 +2,7 @@ package com.lns.inventory.controller;
 
 import com.lns.inventory.dto.ProductRequestDTO;
 import com.lns.inventory.dto.ProductResponseDTO;
+import com.lns.inventory.dto.request.ProductSearchRequest;
 import com.lns.inventory.entity.Product;
 import com.lns.inventory.service.ProductService;
 import jakarta.validation.Valid;
@@ -23,26 +24,8 @@ public class ProductController {
     }
 
     @GetMapping
-    public Page<ProductResponseDTO> getProducts(
-            @RequestParam(defaultValue = "0") int page,
-            @RequestParam(defaultValue = "10") int size,
-            @RequestParam(defaultValue = "id") String sortBy,
-            @RequestParam(defaultValue = "asc") String direction,
-            @RequestParam(required = false) String keyword,
-            @RequestParam(required = false) BigDecimal minPrice,
-            @RequestParam(required = false) BigDecimal maxPrice,
-            @RequestParam(required = false) Integer minQuantity,
-            @RequestParam(required = false) Integer maxQuantity) {
-        return productService.getProducts(
-                page,
-                size,
-                sortBy,
-                direction,
-                keyword,
-                minPrice,
-                maxPrice,
-                minQuantity,
-                maxQuantity);
+    public Page<ProductResponseDTO> getProducts(ProductSearchRequest request) {
+        return productService.getProducts(request);
     }
 
     @PostMapping

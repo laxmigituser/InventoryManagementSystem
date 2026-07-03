@@ -276,3 +276,11 @@ Supported filters:
 - Maximum quantity
 All filters work together with pagination and sorting.
 
+## Lesson 29 - Search Request DTO
+Refactored product search API to use a ProductSearchRequest DTO.
+Benefits:
+- Cleaner controller
+- Easier validation
+- Easier extension
+- Better readability
+

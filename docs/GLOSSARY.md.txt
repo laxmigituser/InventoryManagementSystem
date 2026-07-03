@@ -70,6 +70,7 @@ Options:
 ## JpaSpecificationExecutor : Repository extension that allows executing Specification-based queries.
 ## Predicate : A condition used to filter database records.
 ## Specification Chaining : Combining multiple Specifications using `and()` or `or()` to build dynamic queries.
+## Request DTO : An object that groups incoming API parameters into a single class, improving readability, validation, and maintainability.
 
 
 
