@@ -313,5 +313,10 @@ Implemented:
 - Added CategoryInUseException
 - Prevented deletion of Categories containing Products
 
+## Supplier Module
+- Supplier entity created
+- Lifecycle callbacks added
+- Database schema generated
+
 
 

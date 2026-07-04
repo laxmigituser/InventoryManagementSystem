@@ -220,5 +220,10 @@ Major Milestone Achieved
 - Nested DTOs
 - Referential integrity
 
+## Lesson 33
+- Started Supplier Module
+- Added Supplier entity
+- Database table created
+
 
 

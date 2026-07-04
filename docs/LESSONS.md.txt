@@ -172,5 +172,7 @@ Topics Covered
 - Business Rule Validation
 - Prevent Delete
 
+- [x] Lesson 33 - Supplier Entity
+
 
 
