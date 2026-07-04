@@ -161,5 +161,16 @@ Topics:
 - Duplicate Validation
 - Entity-specific Exceptions
 
+## Lesson 32
+Topic: Product ↔ Category Relationship
+Topics Covered
+- ManyToOne
+- OneToMany
+- Lazy Loading
+- DTO Redesign
+- Service Layer Mapping
+- Business Rule Validation
+- Prevent Delete
+
 
 

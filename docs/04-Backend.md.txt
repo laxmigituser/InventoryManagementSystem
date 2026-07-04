@@ -300,6 +300,18 @@ Implemented:
 - Duplicate category validation
 - Category-specific exceptions
 
+# Lesson 32 - Product Category Relationship
+
+## Implemented
+- Product → Category mapping using `@ManyToOne`
+- Category → Products mapping using `@OneToMany`
+- Added `categoryId` to ProductRequestDTO
+- Added `CategorySummaryDTO` to ProductResponseDTO
+- Updated ProductMapper
+- Updated ProductService
+- Added Category existence validation
+- Added CategoryInUseException
+- Prevented deletion of Categories containing Products
 
 
 

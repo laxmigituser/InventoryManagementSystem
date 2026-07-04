@@ -138,6 +138,30 @@ GET    /api/v1/categories/{id}
 PUT    /api/v1/categories/{id}
 DELETE /api/v1/categories/{id}
 
+# Lesson 32 - API Changes
+## Product Create Request
+{
+  "name": "...",
+  "description": "...",
+  "price": 100,
+  "quantity": 10,
+  "categoryId": 1
+}
+
+## Product Response
+{
+  "id": 1,
+  "name": "...",
+  "category": {
+    "id": 1,
+    "name": "Electronics"
+  }
+}
+
+## Delete Category
+Returns: 409 CONFLICT
+If Products are linked.
+
 
 
 

@@ -3,10 +3,14 @@ package com.lns.inventory.service;
 import com.lns.inventory.dto.request.ProductRequestDTO;
 import com.lns.inventory.dto.response.ProductResponseDTO;
 import com.lns.inventory.dto.request.ProductSearchRequest;
+import com.lns.inventory.entity.Category;
 import com.lns.inventory.entity.Product;
+import com.lns.inventory.exception.CategoryNotFoundException;
 import com.lns.inventory.exception.ProductNotFoundException;
 import com.lns.inventory.mapper.ProductMapper;
+import com.lns.inventory.repository.CategoryRepository;
 import com.lns.inventory.repository.ProductRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -18,13 +22,15 @@ import com.lns.inventory.specification.ProductSpecification;
 import org.springframework.data.jpa.domain.Specification;
 
 @Service
+@RequiredArgsConstructor
 public class ProductService {
 
     private final ProductRepository productRepository;
+    private final CategoryRepository categoryRepository;
 
-    public ProductService(ProductRepository productRepository) {
-        this.productRepository = productRepository;
-    }
+//    public ProductService(ProductRepository productRepository) {
+//        this.productRepository = productRepository;
+//    }
 
     public List<ProductResponseDTO> getAllProducts() {
         return productRepository.findAll().stream()
@@ -33,9 +39,12 @@ public class ProductService {
     }
 
     public ProductResponseDTO createProduct(ProductRequestDTO dto) {
-        Product product = ProductMapper.toEntity(dto);
-        Product savedProduct = productRepository.save(product);
-        return ProductMapper.toResponseDTO(savedProduct);
+        Category category = categoryRepository
+                .findById(dto.getCategoryId())
+                .orElseThrow(() -> new CategoryNotFoundException(dto.getCategoryId()));
+        Product product = ProductMapper.toEntity(dto, category);
+        product = productRepository.save(product);
+        return ProductMapper.toResponseDTO(product);
     }
 
     public ProductResponseDTO  getProductById(Long id) {
@@ -52,9 +61,10 @@ public class ProductService {
         existingProduct.setDescription(dto.getDescription());
         existingProduct.setPrice(dto.getPrice());
         existingProduct.setQuantity(dto.getQuantity());
-
+        Category category = categoryRepository.findById(dto.getCategoryId())
+                .orElseThrow(() -> new CategoryNotFoundException(dto.getCategoryId()));
+        existingProduct.setCategory(category);
         Product updatedProduct = productRepository.save(existingProduct);
-
         return ProductMapper.toResponseDTO(updatedProduct);
     }
 

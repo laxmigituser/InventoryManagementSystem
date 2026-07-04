@@ -1,0 +1,323 @@
+# Enterprise Inventory Management System Roadmap
+
+## Project Vision : Build a production-style Inventory Management System that serves as a complete learning platform for:
+
+- Java Spring Boot Backend Development
+- React + TypeScript Frontend Development
+- Playwright UI Automation
+- REST Assured API Automation
+- Cypress Automation
+- Selenium Automation
+- PostgreSQL Database Testing
+- Docker & CI/CD
+- AI-assisted Test Automation
+The final project should closely resemble an enterprise application used in real organizations and be suitable for portfolio, interview preparation, and hands-on practice.
+
+# Technology Stack
+
+## Backend
+- Java 21
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- PostgreSQL
+- Maven
+- JWT Authentication
+- Swagger / OpenAPI
+- Lombok
+
+## Frontend
+- React
+- TypeScript
+- Vite
+- Material UI
+- Axios
+- React Router
+- React Hook Form
+- TanStack Query
+- Recharts
+
+## Database
+- PostgreSQL
+
+## Automation
+- Playwright (TypeScript)
+- REST Assured
+- Cypress
+- Selenium
+- JUnit / TestNG
+
+## DevOps
+- Docker
+- Docker Compose
+- GitHub Actions
+- Jenkins
+
+# Development Principles
+✔ Enterprise coding standards
+✔ SOLID Principles
+✔ Clean Architecture
+✔ DTO Pattern
+✔ Repository Pattern
+✔ Service Layer
+✔ Global Exception Handling
+✔ Validation
+✔ API Documentation
+✔ Meaningful Git Commits
+✔ Feature Branch Development
+
+# Module Roadmap
+## Module 1 - Foundation ✅
+Status: Completed
+### Lessons
+- Spring Boot Setup
+- PostgreSQL Configuration
+- Product CRUD
+- Category CRUD
+- Validation
+- Global Exception Handling
+- Search
+- Pagination
+- Sorting
+- Filtering
+- Product ↔ Category Relationship
+
+## Module 2 - Business Backend
+Status: Planned
+### Supplier Module
+- Supplier CRUD
+- Search Suppliers
+- Products by Supplier
+### Product Enhancement
+- SKU
+- Barcode
+- Product Image
+- Supplier
+- Minimum Stock
+- Maximum Stock
+- Unit
+- Status
+- Manufacturing Date
+- Expiry Date
+
+### Inventory Module
+- Stock In
+- Stock Out
+- Adjustment
+- Return
+- Damage Entry
+- Transfer
+
+### Reports
+- Low Stock
+- Out of Stock
+- Inventory Value
+- Category Report
+- Supplier Report
+- Stock Movement Report
+
+### Dashboard APIs
+- Total Products
+- Total Categories
+- Total Suppliers
+- Inventory Value
+- Low Stock Count
+- Out of Stock Count
+- Recent Activities
+
+### Import / Export
+- Excel Import
+- Excel Export
+- CSV Import
+- CSV Export
+
+### Notifications
+- Low Stock
+- Expiry Alert
+- Import Result
+
+### Audit
+- Created By
+- Updated By
+- Created Date
+- Updated Date
+
+### Soft Delete
+- Logical Delete
+
+## Module 3 - Security
+Status: Planned
+- Login
+- Logout
+- JWT Authentication
+- Refresh Token
+- Register User
+- Password Encryption
+- Forgot Password
+- Change Password
+
+### Roles
+- ADMIN
+- MANAGER
+- EMPLOYEE
+
+## Module 4 - React Frontend
+Status: Planned
+### Authentication
+- Login
+- Logout
+- Forgot Password
+
+### Dashboard
+- KPI Cards
+- Charts
+- Activity Timeline
+
+### Product Management
+- CRUD
+- Search
+- Filters
+- Pagination
+- Product Images
+- Import
+- Export
+
+### Category Management
+- CRUD
+
+### Supplier Management
+- CRUD
+
+### Inventory
+- Stock In
+- Stock Out
+- Stock History
+
+### Reports
+- Dashboard Reports
+- Inventory Reports
+- Supplier Reports
+
+### User Management
+- Users
+- Roles
+- Permissions
+
+### Settings
+- Profile
+- Theme
+- Preferences
+
+### UI Features
+- Responsive Design
+- Dark Mode
+- Toast Notifications
+- Confirmation Dialogs
+- Skeleton Loading
+- Error Pages
+
+## Module 5 - Playwright Framework (TypeScript)
+Status: Planned
+### Framework
+- Page Object Model
+- Fixtures
+- Test Data Management
+- API + UI Hybrid Testing
+- Authentication Fixtures
+- Parallel Execution
+- Reporting
+- Screenshots
+- Videos
+- Traces
+
+### Advanced
+- Network Mocking
+- File Upload
+- File Download
+- Visual Testing
+- Accessibility Testing
+- Cross Browser Execution
+
+## Module 6 - REST Assured Framework
+Status: Planned
+- CRUD Testing
+- JWT Testing
+- Schema Validation
+- Database Validation
+- End-to-End APIs
+- Data Driven Testing
+
+## Module 7 - Cypress Framework
+Status: Planned
+- UI Automation
+- API Testing
+- Component Testing
+
+## Module 8 - Selenium Framework
+Status: Planned
+- Java
+- TestNG
+- Grid
+- Parallel Execution
+
+## Module 9 - DevOps
+Status: Planned
+- Docker
+- Docker Compose
+- GitHub Actions
+- Jenkins Pipeline
+- Deployment
+
+## Module 10 - AI for SDET
+Status: Planned
+- AI Test Generation
+- AI Test Data
+- Prompt Engineering
+- MCP
+- GitHub Copilot
+- Cursor AI
+- AI-assisted Automation
+
+# Git Branch Strategy
+Feature branches only.
+Examples
+feature/backend
+feature/frontend
+
+# Documentation
+Keep updated after every completed lesson.
+- Progress.md
+- LESSONS.md
+- 03-Database.md
+- 04-Backend.md
+- 05-Frontend.md
+- 06-API.md
+- ROADMAP.md
+
+# Project Goals
+By project completion, the application should support:
+✔ Complete Inventory Management
+✔ Authentication & Authorization
+✔ Modern React UI
+✔ REST APIs
+✔ Swagger Documentation
+✔ File Upload
+✔ Import / Export
+✔ Reporting
+✔ Dashboard
+✔ Audit Logs
+✔ Responsive UI
+✔ Dark Mode
+✔ Docker Deployment
+✔ CI/CD
+✔ Enterprise Automation Frameworks
+
+# Success Criteria
+By the end of this roadmap, I should be able to:
+- Build enterprise Spring Boot applications confidently.
+- Build React applications using TypeScript.
+- Design scalable automation frameworks.
+- Explain design decisions in senior SDET interviews.
+- Demonstrate a production-style portfolio project.
+- Deploy the application and automation in CI/CD pipelines.
+
