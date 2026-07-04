@@ -12,4 +12,5 @@ public class ProductResponseDTO {
         private BigDecimal price;
         private Integer quantity;
         private CategorySummaryDTO category;
+        private SupplierSummaryDTO supplier;
 }

@@ -5,6 +5,8 @@ import jakarta.validation.constraints.Email;
 import lombok.*;
 
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "suppliers")
@@ -54,6 +56,12 @@ public class Supplier {
 
     @Column(name = "updated_at")
     private LocalDateTime updatedAt;
+
+    @OneToMany(
+            mappedBy = "supplier",
+            cascade = CascadeType.ALL
+    )
+    private List<Product> products = new ArrayList<>();
 
     @PrePersist
     public void onCreate() {

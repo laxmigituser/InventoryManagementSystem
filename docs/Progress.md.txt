@@ -225,5 +225,25 @@ Major Milestone Achieved
 - Added Supplier entity
 - Database table created
 
+## Lesson 33 - Part 3
+- Created SupplierRequestDTO
+- Created SupplierResponseDTO
+- Updated ProductRequestDTO with supplierId
+- Updated ProductResponseDTO with supplier summary
+
+## Lesson 33
+- Added Supplier module
+- Created Supplier CRUD APIs
+- Linked Product with Supplier
+- Added SupplierMapper
+- Added duplicate validations
+- Prevented deletion of suppliers with linked products
+
+## Lesson 34
+- Added Supplier search endpoint
+- Implemented SupplierSpecification filters
+- Added pagination and sorting
+- Added dynamic search by company, city and status
+
 
 

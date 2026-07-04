@@ -2,6 +2,7 @@ package com.lns.inventory.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
+import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
@@ -24,6 +25,13 @@ public class GlobalExceptionHandler {
     public ProblemDetail handleCategoryNotFound(CategoryNotFoundException ex) {
         ProblemDetail problem = ProblemDetail.forStatus(HttpStatus.NOT_FOUND);
         problem.setTitle("Category Not Found");
+        problem.setDetail(ex.getMessage());
+        return problem;
+    }
+    @ExceptionHandler(SupplierNotFoundException.class)
+    public ProblemDetail handleSupplierNotFound(SupplierNotFoundException ex) {
+        ProblemDetail problem = ProblemDetail.forStatus(HttpStatus.NOT_FOUND);
+        problem.setTitle("Supplier Not Found");
         problem.setDetail(ex.getMessage());
         return problem;
     }
@@ -63,5 +71,13 @@ public class GlobalExceptionHandler {
         problem.setTitle("Category In Use");
         problem.setDetail(ex.getMessage());
         return problem;
+    }
+
+    @ExceptionHandler(DuplicateSupplierException.class)
+    public ResponseEntity<ProblemDetail> handleDuplicateSupplier(DuplicateSupplierException ex) {
+        ProblemDetail problemDetail = ProblemDetail.forStatus(HttpStatus.CONFLICT);
+        problemDetail.setTitle("Duplicate Supplier");
+        problemDetail.setDetail(ex.getMessage());
+        return ResponseEntity.status(HttpStatus.CONFLICT).body(problemDetail);
     }
 }

@@ -318,5 +318,13 @@ Implemented:
 - Lifecycle callbacks added
 - Database schema generated
 
+## Supplier Module
+### Features
+- Supplier CRUD
+- Product-Supplier relationship
+- Duplicate validation
+- DTO mapping
+- Business rule validation
+
 
 

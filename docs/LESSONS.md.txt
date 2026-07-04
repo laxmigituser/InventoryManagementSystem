@@ -174,5 +174,10 @@ Topics Covered
 
 - [x] Lesson 33 - Supplier Entity
 
+- [x] Lesson 33 Part 3 - Supplier DTOs
+
+- [x] Lesson 33 - Supplier Module
+
+- [x] Lesson 34 - Supplier Search with Specifications
 
 
