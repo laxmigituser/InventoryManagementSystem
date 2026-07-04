@@ -245,5 +245,13 @@ Major Milestone Achieved
 - Added pagination and sorting
 - Added dynamic search by company, city and status
 
+## Lesson 35
+- Added Dashboard module
+- Dashboard summary API
+- Product count
+- Category count
+- Supplier count
+- Low stock product count
+
 
 

@@ -12,4 +12,5 @@ import java.math.BigDecimal;
 public interface ProductRepository extends JpaRepository<Product, Long> ,
         JpaSpecificationExecutor<Product> {
     boolean existsByCategoryId(Long categoryId);
+    long countByQuantityLessThan(Integer quantity);
 }

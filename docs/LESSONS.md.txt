@@ -179,5 +179,5 @@ Topics Covered
 - [x] Lesson 33 - Supplier Module
 
 - [x] Lesson 34 - Supplier Search with Specifications
-
+- [x] Lesson 35 - Dashboard APIs
 
