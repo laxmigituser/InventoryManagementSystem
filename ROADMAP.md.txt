@@ -320,129 +320,65 @@ By completion:
 
 **Total Project:** ~145 lessons
 
-Module 2 - Customer Module (Lessons 36–40)
-⬜ Lesson 36 - Customer CRUD
-⬜ Lesson 37 - Customer Search (Specification)
-⬜ Lesson 38 - Customer Validation & Duplicate Checks
-⬜ Lesson 39 - Customer Test Data + API Regression
-⬜ Lesson 40 - Customer Module Refactoring & Documentation
-Module 3 - Product Enhancement (Lessons 41–47)
-⬜ Lesson 41 - SKU Management
-⬜ Lesson 42 - Barcode Support
-⬜ Lesson 43 - Product Image Upload
-⬜ Lesson 44 - Minimum Stock
-⬜ Lesson 45 - Maximum Stock
-⬜ Lesson 46 - Product Status (ACTIVE/INACTIVE)
-⬜ Lesson 47 - Product Enhancement Refactoring
-Module 4 - Inventory Transactions (Lessons 48–56)
-This replaces Purchase Orders, Sales Orders, GRNs, etc.
-⬜ Lesson 48 - InventoryTransaction Entity
-⬜ Lesson 49 - Transaction Types (Stock In / Stock Out / Adjustment)
-⬜ Lesson 50 - Inventory CRUD APIs
-⬜ Lesson 51 - Stock Update Logic
-⬜ Lesson 52 - Transaction Search
-⬜ Lesson 53 - Product History API
-⬜ Lesson 54 - Dashboard Integration
-⬜ Lesson 55 - Validation & Business Rules
-⬜ Lesson 56 - Inventory Module Testing
-Module 5 - Dashboard & Reports (Lessons 57–62)
-⬜ Lesson 57 - Dashboard Enhancement
-⬜ Lesson 58 - Product Report
-⬜ Lesson 59 - Supplier Report
-⬜ Lesson 60 - Customer Report
-⬜ Lesson 61 - Inventory Report
-⬜ Lesson 62 - Report Export
-Module 6 - Import / Export (Lessons 63–67)
-⬜ Lesson 63 - Excel Import
-⬜ Lesson 64 - CSV Import
-⬜ Lesson 65 - Excel Export
-⬜ Lesson 66 - CSV Export
-⬜ Lesson 67 - Import Validation
-Module 7 - Enterprise Features (Lessons 68–75)
-⬜ Lesson 68 - Audit Fields
-⬜ Lesson 69 - Soft Delete
-⬜ Lesson 70 - Flyway Migration
-⬜ Lesson 71 - Swagger/OpenAPI
-⬜ Lesson 72 - Logging
-⬜ Lesson 73 - Docker
-⬜ Lesson 74 - Backend Refactoring
-⬜ Lesson 75 - Backend Review & Final Cleanup
-Module 8 - React Frontend (Lessons 76–100)
-Foundation
-⬜ Lesson 76 - React Setup
-⬜ Lesson 77 - Project Structure
-⬜ Lesson 78 - Routing
-⬜ Lesson 79 - Authentication
-UI
-⬜ Lesson 80 - Dashboard
-⬜ Lesson 81 - Category UI
-⬜ Lesson 82 - Product UI
-⬜ Lesson 83 - Supplier UI
-⬜ Lesson 84 - Customer UI
-⬜ Lesson 85 - Inventory UI
-Advanced
-⬜ Lesson 86 - Reports
-⬜ Lesson 87 - Charts
-⬜ Lesson 88 - File Upload
-⬜ Lesson 89 - Import/Export
-⬜ Lesson 90 - Global Error Handling
-⬜ Lesson 91 - Toasts
-⬜ Lesson 92 - Confirmation Dialogs
-⬜ Lesson 93 - Skeleton Loading
-⬜ Lesson 94 - Dark Theme
-⬜ Lesson 95 - Responsive Layout
-⬜ Lesson 96 - User Profile
-⬜ Lesson 97 - Role Based UI
-⬜ Lesson 98 - UI Refactoring
-⬜ Lesson 99 - Frontend Testing
-⬜ Lesson 100 - Frontend Review
-Module 9 - Playwright Framework (Lessons 101–112)
-⬜ Lesson 101 - Framework Setup
-⬜ Lesson 102 - POM
-⬜ Lesson 103 - Fixtures
-⬜ Lesson 104 - Authentication
-⬜ Lesson 105 - Product Tests
-⬜ Lesson 106 - Category Tests
-⬜ Lesson 107 - Supplier Tests
-⬜ Lesson 108 - Customer Tests
-⬜ Lesson 109 - Inventory Tests
-⬜ Lesson 110 - API + UI Hybrid
-⬜ Lesson 111 - Reporting
-⬜ Lesson 112 - CI Integration
-Module 10 - REST Assured (Lessons 113–120)
-⬜ Lesson 113 - Framework Setup
-⬜ Lesson 114 - Authentication APIs
-⬜ Lesson 115 - Product APIs
-⬜ Lesson 116 - Supplier APIs
-⬜ Lesson 117 - Customer APIs
-⬜ Lesson 118 - Inventory APIs
-⬜ Lesson 119 - Database Validation
-⬜ Lesson 120 - End-to-End Suite
-Module 11 - Cypress (Lessons 121–126)
-⬜ Lesson 121 - Setup
-⬜ Lesson 122 - Product Tests
-⬜ Lesson 123 - Supplier Tests
-⬜ Lesson 124 - Customer Tests
-⬜ Lesson 125 - Inventory Tests
-⬜ Lesson 126 - Reporting
-Module 12 - Selenium (Lessons 127–132)
-⬜ Lesson 127 - Framework
-⬜ Lesson 128 - Product
-⬜ Lesson 129 - Supplier
-⬜ Lesson 130 - Customer
-⬜ Lesson 131 - Inventory
-⬜ Lesson 132 - Parallel/Grid
-Module 13 - DevOps & AI (Lessons 133–145)
-⬜ Lesson 133 - Docker
-⬜ Lesson 134 - Docker Compose
-⬜ Lesson 135 - GitHub Actions
-⬜ Lesson 136 - Jenkins
-⬜ Lesson 137 - SonarQube
-⬜ Lesson 138 - Deployment
-⬜ Lesson 139 - AI Prompt Engineering
-⬜ Lesson 140 - GitHub Copilot
-⬜ Lesson 141 - Cursor AI
-⬜ Lesson 142 - MCP
-⬜ Lesson 143 - AI Test Generation
-⬜ Lesson 144 - Portfolio Preparation
-⬜ Lesson 145 - Final Project Review
+# Enterprise Inventory Management System - Final Roadmap (v3)
+
+## Phase 1 - Backend Foundation (Lessons 1-35) ✅
+- Completed Foundation, JWT, Product, Category, Supplier, Dashboard.
+
+## Phase 2 - Core Business (Lessons 36-75)
+- [x] 36 Customer CRUD
+- [x] 37 Customer Search
+- [x] 38 Customer Regression
+- [x] 39 Product Enhancements
+- [x] 40 Product Validation
+- [ ] 41 Dashboard Enhancements
+- [ ] 42 Inventory Transaction Entity
+- [ ] 43 Inventory CRUD
+- [ ] 44 Stock In
+- [ ] 45 Stock Out
+- [ ] 46 Stock Adjustment
+- [ ] 47 Transaction Search
+- [ ] 48 Product History
+- [ ] 49 Inventory Dashboard
+- [ ] 50 Inventory Reports
+- [ ] 51 CSV Export
+- [ ] 52 Excel Export
+- [ ] 53 CSV Import
+- [ ] 54 Excel Import
+- [ ] 55 Audit Fields
+- [ ] 56 Soft Delete
+- [ ] 57 Swagger
+- [ ] 58 Logging
+- [ ] 59 Flyway
+- [ ] 60 Docker
+- [ ] 61-75 Refactoring & Hardening
+
+## Phase 3 - Spring Security (Lessons 76-86)
+- Security Architecture
+- JWT Deep Dive
+- RBAC
+- Method Security
+- User Management
+- Password Management
+- Refresh Token
+- CORS/CSRF
+- Rate Limiting
+- Security Testing
+
+## Phase 4 - React (Lessons 87-110)
+React Setup, Routing, Auth, Dashboard, Product, Category, Supplier, Customer, Inventory, Reports, Responsive UI.
+
+## Phase 5 - Playwright (111-122)
+Framework, Fixtures, Auth, POM, Product, Supplier, Customer, Inventory, Hybrid API/UI, Reporting, CI.
+
+## Phase 6 - REST Assured (123-130)
+Framework, CRUD, JWT, Schema, DB Validation, Data Driven, E2E.
+
+## Phase 7 - Cypress (131-136)
+Framework and UI Automation.
+
+## Phase 8 - Selenium (137-142)
+Framework, Grid, Parallel.
+
+## Phase 9 - DevOps & AI (143-155)
+Docker Compose, GitHub Actions, Jenkins, SonarQube, Deployment, Copilot, Cursor, MCP, AI-assisted Automation, Portfolio.
