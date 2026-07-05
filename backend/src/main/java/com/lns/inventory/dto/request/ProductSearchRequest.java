@@ -1,5 +1,6 @@
 package com.lns.inventory.dto.request;
 
+import com.lns.inventory.entity.enums.ProductStatus;
 import lombok.Data;
 import java.math.BigDecimal;
 
@@ -14,4 +15,8 @@ public class ProductSearchRequest {
     private BigDecimal maxPrice;
     private Integer minQuantity;
     private Integer maxQuantity;
+    private String sku;
+    private ProductStatus status;
+    private Long categoryId;
+    private Long supplierId;
 }

@@ -7,7 +7,7 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
 import lombok.Getter;
 import lombok.Setter;
-
+import com.lns.inventory.entity.enums.ProductStatus;
 import java.math.BigDecimal;
 
 @Getter
@@ -35,6 +35,23 @@ public class Product {
     @NotNull(message = "Quantity is required")
     @Min(value = 0, message = "Quantity cannot be negative")
     private Integer quantity;
+
+    @Column(nullable = false, unique = true)
+    private String sku;
+
+    @Column(unique = true)
+    private String barcode;
+
+    private String imageUrl;
+
+    @Column(nullable = false)
+    private Integer minStock = 10;
+
+    private Integer maxStock;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private ProductStatus status = ProductStatus.ACTIVE;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "category_id")

@@ -1,5 +1,6 @@
 package com.lns.inventory.dto.request;
 
+import com.lns.inventory.entity.enums.ProductStatus;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -24,6 +25,22 @@ public class ProductRequestDTO {
     @NotNull(message = "Quantity is required")
     @Min(value = 0, message = "Quantity cannot be negative")
     private Integer quantity;
+
+    @NotBlank(message = "SKU is required")
+    private String sku;
+
+    private String barcode;
+
+    private String imageUrl;
+
+    @NotNull(message = "Minimum stock is required")
+    @Min(value = 0)
+    private Integer minStock;
+
+    private Integer maxStock;
+
+    @NotNull(message = "Status is required")
+    private ProductStatus status;
 
     @NotNull(message = "Category is required")
     private Long categoryId;

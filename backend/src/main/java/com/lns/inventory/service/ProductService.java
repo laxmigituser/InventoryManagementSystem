@@ -6,9 +6,7 @@ import com.lns.inventory.dto.request.ProductSearchRequest;
 import com.lns.inventory.entity.Category;
 import com.lns.inventory.entity.Product;
 import com.lns.inventory.entity.Supplier;
-import com.lns.inventory.exception.CategoryNotFoundException;
-import com.lns.inventory.exception.ProductNotFoundException;
-import com.lns.inventory.exception.SupplierNotFoundException;
+import com.lns.inventory.exception.*;
 import com.lns.inventory.mapper.ProductMapper;
 import com.lns.inventory.repository.CategoryRepository;
 import com.lns.inventory.repository.ProductRepository;
@@ -43,6 +41,14 @@ public class ProductService {
     }
 
     public ProductResponseDTO createProduct(ProductRequestDTO dto) {
+        if (productRepository.existsBySku(dto.getSku())) {
+            throw new DuplicateSkuException(dto.getSku());
+        }
+        if (dto.getBarcode() != null
+                && !dto.getBarcode().isBlank()
+                && productRepository.existsByBarcode(dto.getBarcode())) {
+            throw new DuplicateBarcodeException(dto.getBarcode());
+        }
         Category category = categoryRepository
                 .findById(dto.getCategoryId())
                 .orElseThrow(() -> new CategoryNotFoundException(dto.getCategoryId()));
@@ -63,10 +69,29 @@ public class ProductService {
         Product existingProduct = productRepository.findById(id)
                 .orElseThrow(() ->
                         new ProductNotFoundException(id));
+        if (!existingProduct.getSku().equals(dto.getSku())
+                && productRepository.existsBySku(dto.getSku())) {
+
+            throw new DuplicateSkuException(dto.getSku());
+        }
+
+        if (dto.getBarcode() != null
+                && !dto.getBarcode().isBlank()
+                && !dto.getBarcode().equals(existingProduct.getBarcode())
+                && productRepository.existsByBarcode(dto.getBarcode())) {
+
+            throw new DuplicateBarcodeException(dto.getBarcode());
+        }
         existingProduct.setName(dto.getName());
         existingProduct.setDescription(dto.getDescription());
         existingProduct.setPrice(dto.getPrice());
         existingProduct.setQuantity(dto.getQuantity());
+        existingProduct.setSku(dto.getSku());
+        existingProduct.setBarcode(dto.getBarcode());
+        existingProduct.setImageUrl(dto.getImageUrl());
+        existingProduct.setMinStock(dto.getMinStock());
+        existingProduct.setMaxStock(dto.getMaxStock());
+        existingProduct.setStatus(dto.getStatus());
         Category category = categoryRepository.findById(dto.getCategoryId())
                 .orElseThrow(() -> new CategoryNotFoundException(dto.getCategoryId()));
         existingProduct.setCategory(category);
@@ -106,9 +131,24 @@ public class ProductService {
             specification = specification.and(
                     ProductSpecification.hasMaximumQuantity(request.getMaxQuantity()));
         }
+        if (request.getSku() != null && !request.getSku().isBlank()) {
+            specification = specification.and(
+                    ProductSpecification.hasSku(request.getSku()));
+        }
+        if (request.getStatus() != null) {
+            specification = specification.and(
+                    ProductSpecification.hasStatus(request.getStatus()));
+        }
+        if (request.getCategoryId() != null) {
+            specification = specification.and(
+                    ProductSpecification.hasCategory(request.getCategoryId()));
+        }
+        if (request.getSupplierId() != null) {
+            specification = specification.and(
+                    ProductSpecification.hasSupplier(request.getSupplierId()));
+        }
         return productRepository
                 .findAll(specification, pageable)
                 .map(ProductMapper::toResponseDTO);
-
     }
 }

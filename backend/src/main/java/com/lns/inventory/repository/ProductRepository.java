@@ -13,4 +13,6 @@ public interface ProductRepository extends JpaRepository<Product, Long> ,
         JpaSpecificationExecutor<Product> {
     boolean existsByCategoryId(Long categoryId);
     long countByQuantityLessThan(Integer quantity);
+    boolean existsBySku(String sku);
+    boolean existsByBarcode(String barcode);
 }

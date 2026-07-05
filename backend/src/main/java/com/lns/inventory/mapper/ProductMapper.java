@@ -16,6 +16,12 @@ public class ProductMapper {
         product.setDescription(dto.getDescription());
         product.setPrice(dto.getPrice());
         product.setQuantity(dto.getQuantity());
+        product.setSku(dto.getSku());
+        product.setBarcode(dto.getBarcode());
+        product.setImageUrl(dto.getImageUrl());
+        product.setMinStock(dto.getMinStock());
+        product.setMaxStock(dto.getMaxStock());
+        product.setStatus(dto.getStatus());
         product.setCategory(category);
         product.setSupplier(supplier);
         return product;
@@ -28,6 +34,12 @@ public class ProductMapper {
         dto.setDescription(product.getDescription());
         dto.setPrice(product.getPrice());
         dto.setQuantity(product.getQuantity());
+        dto.setSku(product.getSku());
+        dto.setBarcode(product.getBarcode());
+        dto.setImageUrl(product.getImageUrl());
+        dto.setMinStock(product.getMinStock());
+        dto.setMaxStock(product.getMaxStock());
+        dto.setStatus(product.getStatus());
         if (product.getCategory() != null) {
             dto.setCategory(CategorySummaryDTO.builder()
                             .id(product.getCategory().getId())
