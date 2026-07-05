@@ -1,17 +1,16 @@
-# Enterprise Inventory Management System Roadmap
 
-## Project Vision : Build a production-style Inventory Management System that serves as a complete learning platform for:
+# Enterprise Inventory Management System Roadmap (Updated)
 
-- Java Spring Boot Backend Development
-- React + TypeScript Frontend Development
-- Playwright UI Automation
-- REST Assured API Automation
-- Cypress Automation
-- Selenium Automation
-- PostgreSQL Database Testing
+## Project Vision
+Build a production-style Inventory Management System focused on showcasing:
+- Java 21 & Spring Boot
+- React + TypeScript
+- PostgreSQL
+- Playwright, REST Assured, Cypress, Selenium
 - Docker & CI/CD
-- AI-assisted Test Automation
-The final project should closely resemble an enterprise application used in real organizations and be suitable for portfolio, interview preparation, and hands-on practice.
+- Enterprise architecture and automation practices
+
+---
 
 # Technology Stack
 
@@ -25,6 +24,8 @@ The final project should closely resemble an enterprise application used in real
 - JWT Authentication
 - Swagger / OpenAPI
 - Lombok
+- Flyway
+- Logback
 
 ## Frontend
 - React
@@ -37,93 +38,107 @@ The final project should closely resemble an enterprise application used in real
 - TanStack Query
 - Recharts
 
-## Database
-- PostgreSQL
-
 ## Automation
-- Playwright (TypeScript)
+- Playwright
 - REST Assured
 - Cypress
 - Selenium
-- JUnit / TestNG
+- TestNG / JUnit
 
 ## DevOps
 - Docker
 - Docker Compose
 - GitHub Actions
 - Jenkins
+- SonarQube
+
+---
 
 # Development Principles
-✔ Enterprise coding standards
-✔ SOLID Principles
-✔ Clean Architecture
-✔ DTO Pattern
-✔ Repository Pattern
-✔ Service Layer
-✔ Global Exception Handling
-✔ Validation
-✔ API Documentation
-✔ Meaningful Git Commits
-✔ Feature Branch Development
 
-# Module Roadmap
-## Module 1 - Foundation ✅
-Status: Completed
-### Lessons
-- Spring Boot Setup
-- PostgreSQL Configuration
-- Product CRUD
-- Category CRUD
+- SOLID Principles
+- Clean Architecture
+- DTO Pattern
+- Repository Pattern
+- Service Layer
+- Static Mapper Classes
+- Specification Pattern
 - Validation
 - Global Exception Handling
-- Search
+- ProblemDetail Error Responses
+- Feature Branch Development
+- Documentation after every lesson
+
+---
+
+# Module Roadmap
+
+## Module 1 – Foundation ✅ (Completed)
+
+- Spring Boot Setup
+- PostgreSQL Configuration
+- JWT Authentication
+- Product CRUD
+- Category CRUD
+- Product ↔ Category
+- Validation
+- Exception Handling
 - Pagination
 - Sorting
-- Filtering
-- Product ↔ Category Relationship
+- Specifications
 
-## Module 2 - Business Backend
-Status: Planned
-### Supplier Module
-- Supplier CRUD
-- Search Suppliers
-- Products by Supplier
-### Product Enhancement
+---
+
+## Module 2 – Core Business Backend
+
+### Product
+- CRUD
+- Search
 - SKU
 - Barcode
-- Product Image
-- Supplier
-- Minimum Stock
-- Maximum Stock
-- Unit
+- Image URL
+- Min Stock
+- Max Stock
 - Status
-- Manufacturing Date
-- Expiry Date
+- Category Relationship
+- Supplier Relationship
 
-### Inventory Module
+### Category
+- CRUD
+- Search
+
+### Supplier
+- CRUD
+- Search
+- Product Relationship
+
+### Customer
+- CRUD
+- Search
+
+### Inventory Transactions
 - Stock In
 - Stock Out
-- Adjustment
-- Return
-- Damage Entry
-- Transfer
+- Stock Adjustment
+- Transaction History
 
-### Reports
-- Low Stock
-- Out of Stock
-- Inventory Value
-- Category Report
-- Supplier Report
-- Stock Movement Report
-
-### Dashboard APIs
+### Dashboard
 - Total Products
 - Total Categories
 - Total Suppliers
-- Inventory Value
-- Low Stock Count
-- Out of Stock Count
-- Recent Activities
+- Total Customers
+- Low Stock
+- Out of Stock
+- Recent Products
+- Recent Inventory Transactions
+
+### Reports
+- Product Report
+- Supplier Report
+- Customer Report
+- Inventory Summary
+- Low Stock Report
+- Inventory Transaction Report
 
 ### Import / Export
 - Excel Import
@@ -132,8 +147,7 @@ Status: Planned
 - CSV Export
 
 ### Notifications
-- Low Stock
-- Expiry Alert
+- Low Stock Alert
 - Import Result
 
 ### Audit
@@ -143,149 +157,125 @@ Status: Planned
 - Updated Date
 
 ### Soft Delete
-- Logical Delete
 
-## Module 3 - Security
-Status: Planned
+---
+
+## Module 3 – Security
+
 - Login
 - Logout
-- JWT Authentication
+- JWT
 - Refresh Token
 - Register User
-- Password Encryption
 - Forgot Password
 - Change Password
 
-### Roles
+Roles:
 - ADMIN
 - MANAGER
-- EMPLOYEE
+- VIEWER
 
-## Module 4 - React Frontend
-Status: Planned
-### Authentication
+---
+
+## Module 4 – React Frontend
+
 - Login
-- Logout
-- Forgot Password
-
-### Dashboard
-- KPI Cards
-- Charts
-- Activity Timeline
-
-### Product Management
-- CRUD
-- Search
-- Filters
-- Pagination
-- Product Images
-- Import
-- Export
-
-### Category Management
-- CRUD
-
-### Supplier Management
-- CRUD
-
-### Inventory
-- Stock In
-- Stock Out
-- Stock History
-
-### Reports
-- Dashboard Reports
-- Inventory Reports
-- Supplier Reports
-
-### User Management
-- Users
-- Roles
-- Permissions
-
-### Settings
+- Dashboard
+- Products
+- Categories
+- Suppliers
+- Customers
+- Inventory Transactions
+- Reports
+- User Management
 - Profile
-- Theme
-- Preferences
-
-### UI Features
-- Responsive Design
+- Responsive UI
 - Dark Mode
-- Toast Notifications
-- Confirmation Dialogs
-- Skeleton Loading
-- Error Pages
 
-## Module 5 - Playwright Framework (TypeScript)
-Status: Planned
-### Framework
-- Page Object Model
+---
+
+## Module 5 – Playwright Framework
+
+- POM
 - Fixtures
-- Test Data Management
-- API + UI Hybrid Testing
-- Authentication Fixtures
+- Authentication
+- API + UI Hybrid
 - Parallel Execution
 - Reporting
+- Traces
 - Screenshots
 - Videos
-- Traces
-
-### Advanced
 - Network Mocking
-- File Upload
-- File Download
+- Accessibility
 - Visual Testing
-- Accessibility Testing
-- Cross Browser Execution
 
-## Module 6 - REST Assured Framework
-Status: Planned
+---
+
+## Module 6 – REST Assured Framework
+
 - CRUD Testing
 - JWT Testing
 - Schema Validation
 - Database Validation
 - End-to-End APIs
+- Negative Testing
 - Data Driven Testing
 
-## Module 7 - Cypress Framework
-Status: Planned
+---
+
+## Module 7 – Cypress
+
 - UI Automation
 - API Testing
 - Component Testing
 
-## Module 8 - Selenium Framework
-Status: Planned
-- Java
+---
+
+## Module 8 – Selenium
+
+- Selenium
 - TestNG
 - Grid
 - Parallel Execution
 
-## Module 9 - DevOps
-Status: Planned
+---
+
+## Module 9 – DevOps
+
 - Docker
 - Docker Compose
 - GitHub Actions
-- Jenkins Pipeline
-- Deployment
+- Jenkins
+- SonarQube
+- Environment Profiles
+- Logging
 
-## Module 10 - AI for SDET
-Status: Planned
-- AI Test Generation
-- AI Test Data
+---
+
+## Module 10 – AI for SDET
+
 - Prompt Engineering
-- MCP
 - GitHub Copilot
 - Cursor AI
-- AI-assisted Automation
+- MCP
+- AI Test Generation
+- AI Test Data
+- AI-assisted Playwright
+- AI-assisted REST Assured
+
+---
 
 # Git Branch Strategy
-Feature branches only.
-Examples
-feature/backend
-feature/frontend
+
+- feature/backend
+- feature/frontend
+
+---
 
 # Documentation
-Keep updated after every completed lesson.
+
+Update after every lesson:
+
 - Progress.md
 - LESSONS.md
 - 03-Database.md
@@ -294,30 +284,165 @@ Keep updated after every completed lesson.
 - 06-API.md
 - ROADMAP.md
 
-# Project Goals
-By project completion, the application should support:
-✔ Complete Inventory Management
-✔ Authentication & Authorization
-✔ Modern React UI
-✔ REST APIs
-✔ Swagger Documentation
-✔ File Upload
-✔ Import / Export
-✔ Reporting
-✔ Dashboard
-✔ Audit Logs
-✔ Responsive UI
-✔ Dark Mode
-✔ Docker Deployment
-✔ CI/CD
-✔ Enterprise Automation Frameworks
+---
 
 # Success Criteria
-By the end of this roadmap, I should be able to:
-- Build enterprise Spring Boot applications confidently.
-- Build React applications using TypeScript.
-- Design scalable automation frameworks.
-- Explain design decisions in senior SDET interviews.
-- Demonstrate a production-style portfolio project.
-- Deploy the application and automation in CI/CD pipelines.
 
+By completion:
+
+- Production-style Inventory Management System
+- Secure REST APIs
+- React Frontend
+- Swagger Documentation
+- Import / Export
+- Dashboard & Reports
+- Audit & Soft Delete
+- Docker Deployment
+- CI/CD Pipeline
+- Enterprise Automation Frameworks
+- Portfolio-ready project
+
+---
+
+# Estimated Scope
+
+## Backend
+~75 lessons
+
+## Frontend
+~25 lessons
+
+## Automation
+~30 lessons
+
+## DevOps & AI
+~15 lessons
+
+**Total Project:** ~145 lessons
+
+Module 2 - Customer Module (Lessons 36–40)
+⬜ Lesson 36 - Customer CRUD
+⬜ Lesson 37 - Customer Search (Specification)
+⬜ Lesson 38 - Customer Validation & Duplicate Checks
+⬜ Lesson 39 - Customer Test Data + API Regression
+⬜ Lesson 40 - Customer Module Refactoring & Documentation
+Module 3 - Product Enhancement (Lessons 41–47)
+⬜ Lesson 41 - SKU Management
+⬜ Lesson 42 - Barcode Support
+⬜ Lesson 43 - Product Image Upload
+⬜ Lesson 44 - Minimum Stock
+⬜ Lesson 45 - Maximum Stock
+⬜ Lesson 46 - Product Status (ACTIVE/INACTIVE)
+⬜ Lesson 47 - Product Enhancement Refactoring
+Module 4 - Inventory Transactions (Lessons 48–56)
+This replaces Purchase Orders, Sales Orders, GRNs, etc.
+⬜ Lesson 48 - InventoryTransaction Entity
+⬜ Lesson 49 - Transaction Types (Stock In / Stock Out / Adjustment)
+⬜ Lesson 50 - Inventory CRUD APIs
+⬜ Lesson 51 - Stock Update Logic
+⬜ Lesson 52 - Transaction Search
+⬜ Lesson 53 - Product History API
+⬜ Lesson 54 - Dashboard Integration
+⬜ Lesson 55 - Validation & Business Rules
+⬜ Lesson 56 - Inventory Module Testing
+Module 5 - Dashboard & Reports (Lessons 57–62)
+⬜ Lesson 57 - Dashboard Enhancement
+⬜ Lesson 58 - Product Report
+⬜ Lesson 59 - Supplier Report
+⬜ Lesson 60 - Customer Report
+⬜ Lesson 61 - Inventory Report
+⬜ Lesson 62 - Report Export
+Module 6 - Import / Export (Lessons 63–67)
+⬜ Lesson 63 - Excel Import
+⬜ Lesson 64 - CSV Import
+⬜ Lesson 65 - Excel Export
+⬜ Lesson 66 - CSV Export
+⬜ Lesson 67 - Import Validation
+Module 7 - Enterprise Features (Lessons 68–75)
+⬜ Lesson 68 - Audit Fields
+⬜ Lesson 69 - Soft Delete
+⬜ Lesson 70 - Flyway Migration
+⬜ Lesson 71 - Swagger/OpenAPI
+⬜ Lesson 72 - Logging
+⬜ Lesson 73 - Docker
+⬜ Lesson 74 - Backend Refactoring
+⬜ Lesson 75 - Backend Review & Final Cleanup
+Module 8 - React Frontend (Lessons 76–100)
+Foundation
+⬜ Lesson 76 - React Setup
+⬜ Lesson 77 - Project Structure
+⬜ Lesson 78 - Routing
+⬜ Lesson 79 - Authentication
+UI
+⬜ Lesson 80 - Dashboard
+⬜ Lesson 81 - Category UI
+⬜ Lesson 82 - Product UI
+⬜ Lesson 83 - Supplier UI
+⬜ Lesson 84 - Customer UI
+⬜ Lesson 85 - Inventory UI
+Advanced
+⬜ Lesson 86 - Reports
+⬜ Lesson 87 - Charts
+⬜ Lesson 88 - File Upload
+⬜ Lesson 89 - Import/Export
+⬜ Lesson 90 - Global Error Handling
+⬜ Lesson 91 - Toasts
+⬜ Lesson 92 - Confirmation Dialogs
+⬜ Lesson 93 - Skeleton Loading
+⬜ Lesson 94 - Dark Theme
+⬜ Lesson 95 - Responsive Layout
+⬜ Lesson 96 - User Profile
+⬜ Lesson 97 - Role Based UI
+⬜ Lesson 98 - UI Refactoring
+⬜ Lesson 99 - Frontend Testing
+⬜ Lesson 100 - Frontend Review
+Module 9 - Playwright Framework (Lessons 101–112)
+⬜ Lesson 101 - Framework Setup
+⬜ Lesson 102 - POM
+⬜ Lesson 103 - Fixtures
+⬜ Lesson 104 - Authentication
+⬜ Lesson 105 - Product Tests
+⬜ Lesson 106 - Category Tests
+⬜ Lesson 107 - Supplier Tests
+⬜ Lesson 108 - Customer Tests
+⬜ Lesson 109 - Inventory Tests
+⬜ Lesson 110 - API + UI Hybrid
+⬜ Lesson 111 - Reporting
+⬜ Lesson 112 - CI Integration
+Module 10 - REST Assured (Lessons 113–120)
+⬜ Lesson 113 - Framework Setup
+⬜ Lesson 114 - Authentication APIs
+⬜ Lesson 115 - Product APIs
+⬜ Lesson 116 - Supplier APIs
+⬜ Lesson 117 - Customer APIs
+⬜ Lesson 118 - Inventory APIs
+⬜ Lesson 119 - Database Validation
+⬜ Lesson 120 - End-to-End Suite
+Module 11 - Cypress (Lessons 121–126)
+⬜ Lesson 121 - Setup
+⬜ Lesson 122 - Product Tests
+⬜ Lesson 123 - Supplier Tests
+⬜ Lesson 124 - Customer Tests
+⬜ Lesson 125 - Inventory Tests
+⬜ Lesson 126 - Reporting
+Module 12 - Selenium (Lessons 127–132)
+⬜ Lesson 127 - Framework
+⬜ Lesson 128 - Product
+⬜ Lesson 129 - Supplier
+⬜ Lesson 130 - Customer
+⬜ Lesson 131 - Inventory
+⬜ Lesson 132 - Parallel/Grid
+Module 13 - DevOps & AI (Lessons 133–145)
+⬜ Lesson 133 - Docker
+⬜ Lesson 134 - Docker Compose
+⬜ Lesson 135 - GitHub Actions
+⬜ Lesson 136 - Jenkins
+⬜ Lesson 137 - SonarQube
+⬜ Lesson 138 - Deployment
+⬜ Lesson 139 - AI Prompt Engineering
+⬜ Lesson 140 - GitHub Copilot
+⬜ Lesson 141 - Cursor AI
+⬜ Lesson 142 - MCP
+⬜ Lesson 143 - AI Test Generation
+⬜ Lesson 144 - Portfolio Preparation
+⬜ Lesson 145 - Final Project Review

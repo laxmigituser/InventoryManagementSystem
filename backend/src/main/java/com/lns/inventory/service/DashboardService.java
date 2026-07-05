@@ -12,9 +12,7 @@ import org.springframework.stereotype.Service;
 public class DashboardService {
 
     private final ProductRepository productRepository;
-
     private final CategoryRepository categoryRepository;
-
     private final SupplierRepository supplierRepository;
 
     public DashboardResponseDTO getDashboardSummary() {
@@ -22,8 +20,7 @@ public class DashboardService {
                 .totalProducts(productRepository.count())
                 .totalCategories(categoryRepository.count())
                 .totalSuppliers(supplierRepository.count())
-                .lowStockProducts(
-                        productRepository.countByQuantityLessThan(10)
-                ).build();
+                .lowStockProducts(productRepository.countByQuantityLessThan(10))
+                .build();
     }
 }

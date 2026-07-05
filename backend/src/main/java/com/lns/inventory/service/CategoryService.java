@@ -39,8 +39,7 @@ public class CategoryService {
 
     public CategoryResponseDTO getById(Long id) {
         Category category = categoryRepository.findById(id)
-                .orElseThrow(() ->
-                        new CategoryNotFoundException(id));
+                .orElseThrow(() -> new CategoryNotFoundException(id));
         return CategoryMapper.toResponseDTO(category);
     }
 

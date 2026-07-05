@@ -180,4 +180,6 @@ Topics Covered
 
 - [x] Lesson 34 - Supplier Search with Specifications
 - [x] Lesson 35 - Dashboard APIs
+- [ ] Lesson 36 - Customer Module (In Progress)
+- [x] Lesson 36 - Customer CRUD
 

@@ -253,5 +253,17 @@ Major Milestone Achieved
 - Supplier count
 - Low stock product count
 
+## Lesson 36 - Part 1
+- Created Customer entity
+- Added Customer repository
+- Added Customer DTOs
+- Added Customer exceptions
+
+## Lesson 36 - Part 2
+- Implemented CustomerMapper
+- Implemented CustomerService
+- Implemented CustomerController
+- Added Customer CRUD APIs
+- Added duplicate email and phone validation
 
 
