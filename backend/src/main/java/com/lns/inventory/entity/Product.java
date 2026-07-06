@@ -9,6 +9,8 @@ import lombok.Getter;
 import lombok.Setter;
 import com.lns.inventory.entity.enums.ProductStatus;
 import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
 
 @Getter
 @Setter
@@ -60,5 +62,12 @@ public class Product {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "supplier_id", nullable = false)
     private Supplier supplier;
+
+    @OneToMany(
+            mappedBy = "product",
+            cascade = CascadeType.ALL,
+            orphanRemoval = true
+    )
+    private List<InventoryTransaction> inventoryTransactions = new ArrayList<>();
 
 }

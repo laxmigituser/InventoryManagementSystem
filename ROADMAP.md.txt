@@ -331,14 +331,14 @@ By completion:
 - [x] 38 Customer Regression
 - [x] 39 Product Enhancements
 - [x] 40 Product Validation
-- [ ] 41 Dashboard Enhancements
-- [ ] 42 Inventory Transaction Entity
-- [ ] 43 Inventory CRUD
-- [ ] 44 Stock In
-- [ ] 45 Stock Out
-- [ ] 46 Stock Adjustment
-- [ ] 47 Transaction Search
-- [ ] 48 Product History
+- [x] 41 Dashboard Enhancements
+- [x] 42 Inventory Transaction Entity
+- [x] 43 Inventory CRUD
+- [x] 44 Stock In
+- [x] 45 Stock Out
+- [x] 46 Stock Adjustment
+- [x] 47 Transaction Search
+- [x] 48 Product History
 - [ ] 49 Inventory Dashboard
 - [ ] 50 Inventory Reports
 - [ ] 51 CSV Export

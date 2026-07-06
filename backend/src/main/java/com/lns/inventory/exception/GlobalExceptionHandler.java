@@ -127,4 +127,27 @@ public class GlobalExceptionHandler {
                 .status(HttpStatus.CONFLICT)
                 .body(problemDetail);
     }
+
+    @ExceptionHandler(InsufficientStockException.class)
+    public ResponseEntity<ProblemDetail> handleInsufficientStock(InsufficientStockException ex) {
+        ProblemDetail problemDetail = ProblemDetail.forStatus(HttpStatus.BAD_REQUEST);
+        problemDetail.setTitle("Insufficient Stock");
+        problemDetail.setDetail(ex.getMessage());
+        return ResponseEntity.badRequest().body(problemDetail);
+    }
+
+    @ExceptionHandler(StockLimitExceededException.class)
+    public ResponseEntity<ProblemDetail> handleStockLimitExceeded(
+            StockLimitExceededException ex) {
+
+        ProblemDetail problemDetail =
+                ProblemDetail.forStatus(HttpStatus.BAD_REQUEST);
+
+        problemDetail.setTitle("Stock Limit Exceeded");
+        problemDetail.setDetail(ex.getMessage());
+
+        return ResponseEntity
+                .badRequest()
+                .body(problemDetail);
+    }
 }
