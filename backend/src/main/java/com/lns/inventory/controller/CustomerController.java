@@ -52,9 +52,6 @@ public class CustomerController {
     @GetMapping("/search")
     public ResponseEntity<Page<CustomerResponseDTO>> searchCustomers(
             CustomerSearchRequest request) {
-
-        return ResponseEntity.ok(
-                customerService.searchCustomers(request)
-        );
+        return ResponseEntity.ok(customerService.searchCustomers(request));
     }
 }

@@ -6,6 +6,7 @@ import com.lns.inventory.dto.response.SupplierResponseDTO;
 import com.lns.inventory.entity.Supplier;
 import com.lns.inventory.exception.DuplicateSupplierException;
 import com.lns.inventory.exception.ProductNotFoundException;
+import com.lns.inventory.exception.SupplierNotFoundException;
 import com.lns.inventory.mapper.SupplierMapper;
 import com.lns.inventory.repository.SupplierRepository;
 import com.lns.inventory.service.SupplierService;
@@ -42,7 +43,7 @@ public class SupplierService{
     }
 
     public SupplierResponseDTO updateSupplier(Long id, SupplierRequestDTO request) {
-        Supplier supplier = supplierRepository.findById(id).orElseThrow(() -> new ProductNotFoundException(id));
+        Supplier supplier = supplierRepository.findById(id).orElseThrow(() -> new SupplierNotFoundException(id));
         if (!supplier.getSupplierCode().equals(request.getSupplierCode())
                 && supplierRepository.existsBySupplierCode(request.getSupplierCode())) {
             throw new DuplicateSupplierException("Supplier code already exists.");
@@ -71,7 +72,7 @@ public class SupplierService{
     }
 
     public SupplierResponseDTO getSupplierById(Long id) {
-        Supplier supplier = supplierRepository.findById(id).orElseThrow(() -> new ProductNotFoundException(id));
+        Supplier supplier = supplierRepository.findById(id).orElseThrow(() -> new SupplierNotFoundException(id));
         return SupplierMapper.toResponseDTO(supplier);
     }
 

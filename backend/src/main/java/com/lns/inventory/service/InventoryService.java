@@ -3,6 +3,7 @@ package com.lns.inventory.service;
 import com.lns.inventory.dto.request.InventoryAdjustmentRequestDTO;
 import com.lns.inventory.dto.request.InventoryRequestDTO;
 import com.lns.inventory.dto.request.InventoryTransactionSearchRequest;
+import com.lns.inventory.dto.response.InventoryAlertResponseDTO;
 import com.lns.inventory.dto.response.InventoryTransactionResponseDTO;
 import com.lns.inventory.entity.InventoryTransaction;
 import com.lns.inventory.entity.Product;
@@ -10,6 +11,7 @@ import com.lns.inventory.entity.enums.InventoryTransactionType;
 import com.lns.inventory.exception.InsufficientStockException;
 import com.lns.inventory.exception.ProductNotFoundException;
 import com.lns.inventory.exception.StockLimitExceededException;
+import com.lns.inventory.mapper.InventoryAlertMapper;
 import com.lns.inventory.mapper.InventoryMapper;
 import com.lns.inventory.repository.InventoryTransactionRepository;
 import com.lns.inventory.repository.ProductRepository;
@@ -24,6 +26,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
@@ -183,5 +186,38 @@ public class InventoryService {
         return inventoryTransactionRepository
                 .findAll(specification, pageable)
                 .map(InventoryMapper::toResponseDTO);
+    }
+
+    public List<InventoryAlertResponseDTO> getLowStockProducts() {
+
+        return productRepository.findLowStockProducts()
+                .stream()
+                .map(product ->
+                        InventoryAlertMapper.toResponseDTO(
+                                product,
+                                "LOW_STOCK"))
+                .toList();
+    }
+
+    public List<InventoryAlertResponseDTO> getOutOfStockProducts() {
+
+        return productRepository.findByQuantity(0)
+                .stream()
+                .map(product ->
+                        InventoryAlertMapper.toResponseDTO(
+                                product,
+                                "OUT_OF_STOCK"))
+                .toList();
+    }
+
+    public List<InventoryAlertResponseDTO> getNearMaxStockProducts() {
+
+        return productRepository.findNearMaxStockProducts()
+                .stream()
+                .map(product ->
+                        InventoryAlertMapper.toResponseDTO(
+                                product,
+                                "NEAR_MAX_STOCK"))
+                .toList();
     }
 }

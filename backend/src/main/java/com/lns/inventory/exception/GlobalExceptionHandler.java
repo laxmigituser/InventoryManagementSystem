@@ -99,33 +99,21 @@ public class GlobalExceptionHandler {
     }
 
     @ExceptionHandler(DuplicateSkuException.class)
-    public ResponseEntity<ProblemDetail> handleDuplicateSku(
-            DuplicateSkuException ex) {
-
+    public ResponseEntity<ProblemDetail> handleDuplicateSku(DuplicateSkuException ex) {
         ProblemDetail problemDetail =
                 ProblemDetail.forStatus(HttpStatus.CONFLICT);
-
         problemDetail.setTitle("Duplicate SKU");
         problemDetail.setDetail(ex.getMessage());
-
-        return ResponseEntity
-                .status(HttpStatus.CONFLICT)
-                .body(problemDetail);
+        return ResponseEntity.status(HttpStatus.CONFLICT).body(problemDetail);
     }
 
     @ExceptionHandler(DuplicateBarcodeException.class)
-    public ResponseEntity<ProblemDetail> handleDuplicateBarcode(
-            DuplicateBarcodeException ex) {
-
+    public ResponseEntity<ProblemDetail> handleDuplicateBarcode(DuplicateBarcodeException ex) {
         ProblemDetail problemDetail =
                 ProblemDetail.forStatus(HttpStatus.CONFLICT);
-
         problemDetail.setTitle("Duplicate Barcode");
         problemDetail.setDetail(ex.getMessage());
-
-        return ResponseEntity
-                .status(HttpStatus.CONFLICT)
-                .body(problemDetail);
+        return ResponseEntity.status(HttpStatus.CONFLICT).body(problemDetail);
     }
 
     @ExceptionHandler(InsufficientStockException.class)
@@ -137,17 +125,11 @@ public class GlobalExceptionHandler {
     }
 
     @ExceptionHandler(StockLimitExceededException.class)
-    public ResponseEntity<ProblemDetail> handleStockLimitExceeded(
-            StockLimitExceededException ex) {
-
+    public ResponseEntity<ProblemDetail> handleStockLimitExceeded(StockLimitExceededException ex) {
         ProblemDetail problemDetail =
                 ProblemDetail.forStatus(HttpStatus.BAD_REQUEST);
-
         problemDetail.setTitle("Stock Limit Exceeded");
         problemDetail.setDetail(ex.getMessage());
-
-        return ResponseEntity
-                .badRequest()
-                .body(problemDetail);
+        return ResponseEntity.badRequest().body(problemDetail);
     }
 }

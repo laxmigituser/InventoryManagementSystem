@@ -19,10 +19,7 @@ public class ProductController {
         this.productService = productService;
     }
 
-    @GetMapping
-    public Page<ProductResponseDTO> getProducts(ProductSearchRequest request) {
-        return productService.getProducts(request);
-    }
+
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
@@ -46,5 +43,10 @@ public class ProductController {
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void deleteProduct(@PathVariable Long id) {
         productService.deleteProduct(id);
+    }
+
+    @GetMapping
+    public Page<ProductResponseDTO> getProducts(ProductSearchRequest request) {
+        return productService.getProducts(request);
     }
 }
