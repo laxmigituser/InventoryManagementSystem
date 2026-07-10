@@ -1,73 +1,34 @@
 # Backend Fundamentals
 
-## Client
-
-Software that sends requests to the backend.
-
+## Client: Software that sends requests to the backend.
 Examples:
 - Browser
 - Postman
 - Playwright
 
----
+## Server: Software that receives requests and sends responses.
+Our server: Spring Boot
 
-## Server
-
-Software that receives requests and sends responses.
-
-Our server:
-- Spring Boot
-
----
-
-## HTTP
-
-Protocol used for communication between client and server.
-
----
-
+## HTTP: Protocol used for communication between client and server.
 ## HTTP Methods
+GET: Read data
+POST: Create data
+PUT:  Update data
+DELETE: Delete data
 
-GET
-Read data
+## JSON: Format used to exchange data between frontend and backend.
 
-POST
-Create data
+## REST API: Collection of HTTP endpoints exposed by the backend.
 
-PUT
-Update data
-
-DELETE
-Delete data
-
----
-
-## JSON
-
-Format used to exchange data between frontend and backend.
-
----
-
-## REST API
-
-Collection of HTTP endpoints exposed by the backend.
 # Spring Boot Project Setup
-
-## Project Generator
-
-Spring Initializr (https://start.spring.io)
-
-## IDE
-
-IntelliJ IDEA Community Edition
+## Project Generator : Spring Initializr (https://start.spring.io)
+## IDE : IntelliJ IDEA Community Edition
 
 ## Project Structure
-
 InventoryManagementSystem/
 └── backend/
 
 ## Dependencies
-
 - Spring Web
 - Spring Data JPA
 - PostgreSQL Driver
@@ -77,44 +38,26 @@ InventoryManagementSystem/
 - Spring Boot DevTools
 
 # Maven
-
-## What is Maven?
-
-Build automation and dependency management tool.
-
+## What is Maven? : Build automation and dependency management tool.
 Responsibilities:
-
 - Download dependencies
 - Compile Java
 - Run tests
 - Package application
 - Manage versions
 
----
-
-## pom.xml
-
-Project Object Model
-
+## pom.xml : Project Object Model
 Contains:
-
 - Project metadata
 - Dependencies
 - Plugins
 - Build configuration
 
----
-
 ## Common Commands
-
 mvn clean
-
 mvn compile
-
 mvn test
-
 mvn package
-
 mvn clean install
 
 ## Maven Dependencies
@@ -131,41 +74,27 @@ mvn clean install
 | Spring Boot Test | Testing support |
 
 # Spring Boot Startup
-
-## Application Entry Point
-
-InventoryBackendApplication.java
-
+## Application Entry Point : InventoryBackendApplication.java
 ## Startup Flow
-
 main()
 ↓
-
 SpringApplication.run()
 ↓
-
 Read Configuration
 ↓
-
 Create IoC Container
 ↓
-
 Component Scan
 ↓
-
 Create Beans
 ↓
-
 Dependency Injection
 ↓
-
 Start Embedded Tomcat
 ↓
-
 Application Ready
 
 ## Important Concepts
-
 - IoC Container
 - Bean
 - Dependency Injection
@@ -173,79 +102,229 @@ Application Ready
 - Embedded Tomcat
 
 # JPA & Hibernate
-
-## ORM
-
-Object Relational Mapping converts Java objects into database records.
-
-## JPA
-
-Java Persistence API
-
-Specification only.
-
-## Hibernate
-
-Implementation of JPA.
-
-Spring Boot uses Hibernate by default.
-
-## Entity
-
-Represents a database table.
-
+## ORM : Object Relational Mapping converts Java objects into database records.
+## JPA : Java Persistence API . Specification only.
+## Hibernate : Implementation of JPA. Spring Boot uses Hibernate by default.
+## Entity : Represents a database table.
 Annotations learned:
-
 - @Entity
 - @Table
 - @Id
 - @GeneratedValue
 - @Column
+
 ## Product Entity
-
-Entity Name:
-Product
-
-Mapped Table:
-products
-
-Primary Key:
-id
-
-Auto Generation:
-GenerationType.IDENTITY
-
+Entity Name : Product
+Mapped Table: products
+Primary Key: id
+Auto Generation: GenerationType.IDENTITY
 Data Types:
 - String
 - BigDecimal
 - Integer
 - Long
-# Repository Layer
 
-Repository is responsible for database communication.
-
+# Repository Layer : Repository is responsible for database communication.
 Technology:
 - Spring Data JPA
-
-Interface:
-ProductRepository
-
-Extends:
-JpaRepository<Product, Long>
-
+Interface:ProductRepository
+Extends: JpaRepository<Product, Long>
 Benefits:
 - No SQL required
 - CRUD methods generated automatically
 
 # Service Layer
-Purpose:
-Contains business logic.
+Purpose: Contains business logic.
 Annotation:@Service
-Dependency Injection:Constructor Injection
+Dependency Injection : Constructor Injection
 Benefits:
 - Separation of concerns
 - Easier testing
 - Follows SRP
 - Business rules centralized
+
+# Controller Layer
+Annotation : @RestController
+Base Path : /api/v1/products
+Method : GET
+Business Flow:
+Controller
+↓
+Service
+↓
+Repository
+↓
+Database
+
+# Create Product Flow
+POST Request
+↓
+Controller
+↓
+Service
+↓
+Repository
+↓
+Hibernate
+↓
+PostgreSQL
+
+# Path Variables
+Annotation : @PathVariable
+Example : GET /products/1
+Result: Long id = 1
+
+# Global Exception Handling
+Package : exception
+Components:
+- ProductNotFoundException
+- GlobalExceptionHandler
+Annotations:
+@RestControllerAdvice
+@ExceptionHandler
+
+# Bean Validation
+Purpose: Validate incoming requests before processing.
+Annotations:
+- @Valid
+- @NotBlank
+- @NotNull
+- @Positive
+- @Min
+
+## Global Validation Handling
+Implemented centralized validation error handling using:
+- @ControllerAdvice
+- MethodArgumentNotValidException
+- ValidationErrorResponse
+
+## DTO Layer
+Created DTO package.
+Added:
+- ProductRequestDTO
+- ProductResponseDTO
+Purpose:
+- Separate API models from database entities.
+- Prevent exposing JPA entities directly.
+
+## Product Mapper
+Created ProductMapper
+Methods
+- toEntity()
+- toResponseDTO()
+Purpose : Convert DTOs to Entities and vice versa.
+
+## CRUD Completed
+Implemented
+- Create
+- Read by ID
+- Read All
+- Update
+- Delete
+All APIs use DTOs.
+
+## Lesson 22 - CRUD DTO Refactoring
+Completed:
+- GET by ID returns ProductResponseDTO
+- GET ALL returns List<ProductResponseDTO>
+- PUT accepts ProductRequestDTO and returns ProductResponseDTO
+- DELETE unchanged (204 No Content)
+
+## Lesson 23 - Pagination : Implemented pagination using Spring Data JPA.
+Classes used:
+- Page
+- Pageable
+- PageRequest
+Endpoint : GET /api/v1/products?page=0&size=10
+
+## Lesson 24 - Sorting : Implemented dynamic sorting using Spring Data JPA.
+Examples:
+GET /api/v1/products?sortBy=price&direction=desc
+GET /api/v1/products?sortBy=name
+
+## Lesson 25 - Search Products
+Implemented product search using Spring Data JPA Derived Query Methods.
+Features:
+- Case-insensitive search
+- Partial text matching
+- Works with pagination
+- Works with sorting
+
+## Lesson 26 - Price Range Filter
+Implemented filtering by product price using Spring Data JPA.
+Endpoint examples: GET /api/v1/products?minPrice=1000&maxPrice=5000
+
+## Lesson 27 - JPA Specifications
+Introduced the Specification Pattern for dynamic query construction.
+Implemented:
+- Name specification
+- Price specification
+Repository now extends JpaSpecificationExecutor.
+
+### Lesson 27 (Updated)
+- Migrated product search from derived query methods to JPA Specifications.
+- Updated ProductService to use `Specification<Product>`.
+- Removed custom repository search methods.
+- ProductRepository now uses `JpaSpecificationExecutor`.
+
+## Lesson 28 - Dynamic Specifications
+Implemented dynamic product filtering using JPA Specifications.
+Supported filters:
+- Product name
+- Price range
+- Minimum quantity
+- Maximum quantity
+All filters work together with pagination and sorting.
+
+## Lesson 29 - Search Request DTO
+Refactored product search API to use a ProductSearchRequest DTO.
+Benefits:
+- Cleaner controller
+- Easier validation
+- Easier extension
+- Better readability
+
+## Lesson 30 – Category Entity
+Created Category entity.
+Implemented:
+- OneToMany
+- ManyToOne
+- Foreign Key relationship
+- Lazy Loading
+
+## Lesson 31 - Category CRUD
+Implemented:
+- Category CRUD APIs
+- Category DTOs
+- Category Mapper
+- Duplicate category validation
+- Category-specific exceptions
+
+# Lesson 32 - Product Category Relationship
+
+## Implemented
+- Product → Category mapping using `@ManyToOne`
+- Category → Products mapping using `@OneToMany`
+- Added `categoryId` to ProductRequestDTO
+- Added `CategorySummaryDTO` to ProductResponseDTO
+- Updated ProductMapper
+- Updated ProductService
+- Added Category existence validation
+- Added CategoryInUseException
+- Prevented deletion of Categories containing Products
+
+## Supplier Module
+- Supplier entity created
+- Lifecycle callbacks added
+- Database schema generated
+
+## Supplier Module
+### Features
+- Supplier CRUD
+- Product-Supplier relationship
+- Duplicate validation
+- DTO mapping
+- Business rule validation
+
 
 

@@ -82,3 +82,31 @@ Columns:
 - description
 - price
 - quantity
+
+# Database Schema
+
+## Category
+
+| Column | Type |
+|---------|------|
+| id | BIGINT |
+| name | VARCHAR |
+| description | VARCHAR |
+
+## Product
+Added:
+category_id (FK)
+
+# Lesson 32 - Product Category Relationship
+
+## Database Changes
+- Added foreign key `category_id` to `products`
+- Implemented one-to-many relationship:
+  - One Category → Many Products
+  - Many Products → One Category
+- Used lazy loading for associations
+
+## Business Rules
+- Every Product must belong to one Category.
+- Categories with assigned Products cannot be deleted.
+

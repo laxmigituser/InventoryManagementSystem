@@ -27,3 +27,159 @@ Implementation:
 - Created ProductService
 - Added getAllProducts()
 
+## Lesson 14
+Topics:
+- REST Controller
+- Request Mapping
+- Get Mapping
+- JSON Serialization
+Implementation:
+- ProductController
+- GET /api/v1/products
+
+## Lesson 15
+Topics:
+- POST API
+- RequestBody
+- JSON Mapping
+- HTTP 201
+Implementation:
+- createProduct()
+- Save Product to PostgreSQL
+
+## Lesson 16
+Topics:
+- Path Variables
+- Optional
+- GET by ID
+Implementation:
+- getProductById()
+
+## Lesson 17
+Topics
+- RuntimeException
+- Custom Exception
+- Global Exception Handler
+
+Implementation
+- ProductNotFoundException
+- GlobalExceptionHandler
+
+## Lesson 18
+Topics:
+- Bean Validation
+- @Valid
+- Validation Annotations
+Implementation:
+- Product validation
+- Controller validation
+
+## Lesson 19
+Topics
+- @ControllerAdvice
+- Validation Errors
+- MethodArgumentNotValidException
+- Custom Error Response
+
+## Lesson 20
+Topics
+- DTO Pattern
+- Request DTO
+- Response DTO
+- API Layer Separation
+
+## Lesson 21
+Topics
+- Object Mapping
+- ProductMapper
+- DTO Pattern
+
+## Lesson 22
+Topics:
+- DTO Refactoring
+- Java Streams
+- map()
+- Method References
+
+## Lesson 23
+Topics
+- Page
+- Pageable
+- PageRequest
+- Pagination
+
+## Lesson 24
+Topics
+- Sort
+- Sort.by()
+- Ascending
+- Descending
+
+## Lesson 25
+Topics:
+- Derived Query Methods
+- Containing
+- IgnoreCase
+- Optional Request Parameters
+
+## Lesson 26
+Topics:
+- Between
+- BigDecimal
+- Price Filtering
+
+## Lesson 27
+Topics:
+- Specification Pattern
+- Criteria API
+- JpaSpecificationExecutor
+- Dynamic Queries
+
+## Lesson 28
+Topics:
+- Dynamic Specifications
+- Predicate Chaining
+- Optional Filters
+- Enterprise Search APIs
+
+## Lesson 29
+Topics:
+- Request DTO
+- Automatic Spring Binding
+- Cleaner Controllers
+
+## Lesson 30
+Topics
+- ManyToOne
+- OneToMany
+- Lazy Loading
+- Foreign Keys
+
+## Lesson 31
+Topics:
+- CRUD Module Design
+- Duplicate Validation
+- Entity-specific Exceptions
+
+## Lesson 32
+Topic: Product ↔ Category Relationship
+Topics Covered
+- ManyToOne
+- OneToMany
+- Lazy Loading
+- DTO Redesign
+- Service Layer Mapping
+- Business Rule Validation
+- Prevent Delete
+
+- [x] Lesson 33 - Supplier Entity
+
+- [x] Lesson 33 Part 3 - Supplier DTOs
+
+- [x] Lesson 33 - Supplier Module
+
+- [x] Lesson 34 - Supplier Search with Specifications
+- [x] Lesson 35 - Dashboard APIs
+- [ ] Lesson 36 - Customer Module (In Progress)
+- [x] Lesson 36 - Customer CRUD
+

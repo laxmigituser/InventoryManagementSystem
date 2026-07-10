@@ -1,0 +1,70 @@
+# Changelog
+## Lesson 21
+Added
+- ProductMapper
+- DTO to Entity conversion
+- Entity to DTO conversion
+- Controller now uses DTOs
+
+## Lesson 22
+Added
+- Update Product API
+- Delete Product API
+- DTO support for Update
+
+## Lesson 22A
+Changed:
+- All CRUD APIs now use DTOs
+- Introduced Java Streams for entity-to-DTO conversion
+
+## Lesson 23
+Added
+- Pagination support
+- Pageable endpoint
+
+## Lesson 24
+Added
+- Dynamic sorting support
+
+## Lesson 25
+Added:
+- Product search endpoint
+- Case-insensitive partial search
+
+## Lesson 26
+Added:
+- Price range filtering
+
+## Lesson 27
+Added:
+- ProductSpecification
+- JpaSpecificationExecutor support
+
+### Lesson 27 Fix
+- Refactored ProductService to use Specification-based search.
+- Removed dependency on derived query methods.
+
+## Lesson 28
+Added:
+- Quantity-based Specifications
+- Multi-filter dynamic search
+
+## Lesson 29
+Changed:
+Search API now uses ProductSearchRequest DTO.
+
+## Lesson 30
+Added
+- Category Entity
+- Product-Category Relationship
+
+## Lesson 31
+Added:
+- Category CRUD
+- Category DTOs
+- Category Mapper
+- Category Controller
+- Category Service
+
+
+

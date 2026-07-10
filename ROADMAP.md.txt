@@ -1,0 +1,384 @@
+
+# Enterprise Inventory Management System Roadmap (Updated)
+
+## Project Vision
+Build a production-style Inventory Management System focused on showcasing:
+- Java 21 & Spring Boot
+- React + TypeScript
+- PostgreSQL
+- Playwright, REST Assured, Cypress, Selenium
+- Docker & CI/CD
+- Enterprise architecture and automation practices
+
+---
+
+# Technology Stack
+
+## Backend
+- Java 21
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- PostgreSQL
+- Maven
+- JWT Authentication
+- Swagger / OpenAPI
+- Lombok
+- Flyway
+- Logback
+
+## Frontend
+- React
+- TypeScript
+- Vite
+- Material UI
+- Axios
+- React Router
+- React Hook Form
+- TanStack Query
+- Recharts
+
+## Automation
+- Playwright
+- REST Assured
+- Cypress
+- Selenium
+- TestNG / JUnit
+
+## DevOps
+- Docker
+- Docker Compose
+- GitHub Actions
+- Jenkins
+- SonarQube
+
+---
+
+# Development Principles
+
+- SOLID Principles
+- Clean Architecture
+- DTO Pattern
+- Repository Pattern
+- Service Layer
+- Static Mapper Classes
+- Specification Pattern
+- Validation
+- Global Exception Handling
+- ProblemDetail Error Responses
+- Feature Branch Development
+- Documentation after every lesson
+
+---
+
+# Module Roadmap
+
+## Module 1 – Foundation ✅ (Completed)
+
+- Spring Boot Setup
+- PostgreSQL Configuration
+- JWT Authentication
+- Product CRUD
+- Category CRUD
+- Product ↔ Category
+- Validation
+- Exception Handling
+- Pagination
+- Sorting
+- Specifications
+
+---
+
+## Module 2 – Core Business Backend
+
+### Product
+- CRUD
+- Search
+- SKU
+- Barcode
+- Image URL
+- Min Stock
+- Max Stock
+- Status
+- Category Relationship
+- Supplier Relationship
+
+### Category
+- CRUD
+- Search
+
+### Supplier
+- CRUD
+- Search
+- Product Relationship
+
+### Customer
+- CRUD
+- Search
+
+### Inventory Transactions
+- Stock In
+- Stock Out
+- Stock Adjustment
+- Transaction History
+
+### Dashboard
+- Total Products
+- Total Categories
+- Total Suppliers
+- Total Customers
+- Low Stock
+- Out of Stock
+- Recent Products
+- Recent Inventory Transactions
+
+### Reports
+- Product Report
+- Supplier Report
+- Customer Report
+- Inventory Summary
+- Low Stock Report
+- Inventory Transaction Report
+
+### Import / Export
+- Excel Import
+- Excel Export
+- CSV Import
+- CSV Export
+
+### Notifications
+- Low Stock Alert
+- Import Result
+
+### Audit
+- Created By
+- Updated By
+- Created Date
+- Updated Date
+
+### Soft Delete
+
+---
+
+## Module 3 – Security
+
+- Login
+- Logout
+- JWT
+- Refresh Token
+- Register User
+- Forgot Password
+- Change Password
+
+Roles:
+- ADMIN
+- MANAGER
+- VIEWER
+
+---
+
+## Module 4 – React Frontend
+
+- Login
+- Dashboard
+- Products
+- Categories
+- Suppliers
+- Customers
+- Inventory Transactions
+- Reports
+- User Management
+- Profile
+- Responsive UI
+- Dark Mode
+
+---
+
+## Module 5 – Playwright Framework
+
+- POM
+- Fixtures
+- Authentication
+- API + UI Hybrid
+- Parallel Execution
+- Reporting
+- Traces
+- Screenshots
+- Videos
+- Network Mocking
+- Accessibility
+- Visual Testing
+
+---
+
+## Module 6 – REST Assured Framework
+
+- CRUD Testing
+- JWT Testing
+- Schema Validation
+- Database Validation
+- End-to-End APIs
+- Negative Testing
+- Data Driven Testing
+
+---
+
+## Module 7 – Cypress
+
+- UI Automation
+- API Testing
+- Component Testing
+
+---
+
+## Module 8 – Selenium
+
+- Selenium
+- TestNG
+- Grid
+- Parallel Execution
+
+---
+
+## Module 9 – DevOps
+
+- Docker
+- Docker Compose
+- GitHub Actions
+- Jenkins
+- SonarQube
+- Environment Profiles
+- Logging
+
+---
+
+## Module 10 – AI for SDET
+
+- Prompt Engineering
+- GitHub Copilot
+- Cursor AI
+- MCP
+- AI Test Generation
+- AI Test Data
+- AI-assisted Playwright
+- AI-assisted REST Assured
+
+---
+
+# Git Branch Strategy
+
+- feature/backend
+- feature/frontend
+
+---
+
+# Documentation
+
+Update after every lesson:
+
+- Progress.md
+- LESSONS.md
+- 03-Database.md
+- 04-Backend.md
+- 05-Frontend.md
+- 06-API.md
+- ROADMAP.md
+
+---
+
+# Success Criteria
+
+By completion:
+
+- Production-style Inventory Management System
+- Secure REST APIs
+- React Frontend
+- Swagger Documentation
+- Import / Export
+- Dashboard & Reports
+- Audit & Soft Delete
+- Docker Deployment
+- CI/CD Pipeline
+- Enterprise Automation Frameworks
+- Portfolio-ready project
+
+---
+
+# Estimated Scope
+
+## Backend
+~75 lessons
+
+## Frontend
+~25 lessons
+
+## Automation
+~30 lessons
+
+## DevOps & AI
+~15 lessons
+
+**Total Project:** ~145 lessons
+
+# Enterprise Inventory Management System - Final Roadmap (v3)
+
+## Phase 1 - Backend Foundation (Lessons 1-35) ✅
+- Completed Foundation, JWT, Product, Category, Supplier, Dashboard.
+
+## Phase 2 - Core Business (Lessons 36-75)
+- [x] 36 Customer CRUD
+- [x] 37 Customer Search
+- [x] 38 Customer Regression
+- [x] 39 Product Enhancements
+- [x] 40 Product Validation
+- [x] 41 Dashboard Enhancements
+- [x] 42 Inventory Transaction Entity
+- [x] 43 Inventory CRUD
+- [x] 44 Stock In
+- [x] 45 Stock Out
+- [x] 46 Stock Adjustment
+- [x] 47 Transaction Search
+- [x] 48 Product History
+- [x] 49 Inventory Dashboard
+- [ ] 50 Inventory Reports
+- [ ] 51 CSV Export
+- [ ] 52 Excel Export
+- [ ] 53 CSV Import
+- [ ] 54 Excel Import
+- [ ] 55 Audit Fields
+- [ ] 56 Soft Delete
+- [ ] 57 Swagger
+- [ ] 58 Logging
+- [ ] 59 Flyway
+- [ ] 60 Docker
+- [ ] 61-75 Refactoring & Hardening
+
+## Phase 3 - Spring Security (Lessons 76-86)
+- Security Architecture
+- JWT Deep Dive
+- RBAC
+- Method Security
+- User Management
+- Password Management
+- Refresh Token
+- CORS/CSRF
+- Rate Limiting
+- Security Testing
+
+## Phase 4 - React (Lessons 87-110)
+React Setup, Routing, Auth, Dashboard, Product, Category, Supplier, Customer, Inventory, Reports, Responsive UI.
+
+## Phase 5 - Playwright (111-122)
+Framework, Fixtures, Auth, POM, Product, Supplier, Customer, Inventory, Hybrid API/UI, Reporting, CI.
+
+## Phase 6 - REST Assured (123-130)
+Framework, CRUD, JWT, Schema, DB Validation, Data Driven, E2E.
+
+## Phase 7 - Cypress (131-136)
+Framework and UI Automation.
+
+## Phase 8 - Selenium (137-142)
+Framework, Grid, Parallel.
+
+## Phase 9 - DevOps & AI (143-155)
+Docker Compose, GitHub Actions, Jenkins, SonarQube, Deployment, Copilot, Cursor, MCP, AI-assisted Automation, Portfolio.

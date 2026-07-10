@@ -3,106 +3,60 @@ Date: 2026-06-26
 # Progress
 
 ## Completed
-
 - Roadmap created
 - Project folder structure created
 - Documentation structure created
 - Technology stack finalized
 - UI testing framework selected (Playwright + TypeScript)
 
-## Current Lesson
-
-Requirements Gathering
-
-## Next
-
-Create Software Architecture
-
+## Current Lesson : Requirements Gathering
+## Next : Create Software Architecture
 ## Completed
-
 - Software architecture defined
 - Request flow understood
 - Application modules identified
 
-## Current Lesson
-
-Lesson 2 – Software Architecture
-
-## Next
-
-Lesson 3 – Database Design
-
+## Current Lesson : Lesson 2 – Software Architecture
+## Next : Lesson 3 – Database Design
 ## Completed
-
 - Database entities identified
 - Relationships defined
 - Initial schema documented
 
-## Current Lesson
-
-Lesson 3 – Database Design
-
-## Next
-
-Lesson 4 – Development Environment & Git Workflow
-
+## Current Lesson : Lesson 3 – Database Design
+## Next : Lesson 4 – Development Environment & Git Workflow
 ## Completed
-
 - Development tools verified
 - Git configured
 - GitHub repository connected
 
-## Current Lesson
-
-Lesson 4 – Development Environment & Git Workflow
-
-## Next
-
-Lesson 5 – Spring Boot Fundamentals
+## Current Lesson : Lesson 4 – Development Environment & Git Workflow
+## Next : Lesson 5 – Spring Boot Fundamentals
 ## Completed
-
 - Client/Server architecture
 - HTTP
 - REST API
 - JSON
 
-## Current Lesson
-
-Backend Fundamentals
-
-## Next
-
-Create Spring Boot Project
+## Current Lesson : Backend Fundamentals
+## Next : Create Spring Boot Project
 ## Completed
-
 - Spring Boot project generated
 - Backend project imported into IntelliJ
 - Project structure reviewed
 
-## Current
-
-Reviewing generated Spring Boot files
-
-## Next
-
-Understand Maven and pom.xml
+## Current : Reviewing generated Spring Boot files
+## Next : Understand Maven and pom.xml
 ## Completed
-
 - Spring Boot project created
 - Project imported into IntelliJ
 - Project structure verified
 
-## Current
-
-Understanding generated Spring Boot project
-
-## Next
-
-Learn Maven and pom.xml
+## Current : Understanding generated Spring Boot project
+## Next : Learn Maven and pom.xml
 # Project Progress
 
 ## Phase 1 - Backend Foundation ✅
-
 - [x] Project Setup
 - [x] Maven Configuration
 - [x] PostgreSQL Configuration
@@ -113,43 +67,203 @@ Learn Maven and pom.xml
 - [x] Postman Testing
 
 ## Next
-
 - [ ] JPA & Hibernate
 - [ ] Product Entity
 - [ ] Product Repository
 - [ ] Product Service
 - [ ] Product Controller
-## Completed
 
+## Completed
 - Spring Boot setup
 - PostgreSQL configuration
 - Health API
 - Security configuration
 - Product Entity created
+
 ## Lesson 11 - Product Entity
-
 ### Completed
-
 - Learned ORM concepts
 - Learned JPA
 - Learned Hibernate
 - Created Product Entity
 - Hibernate generated products table
 - Verified table in PostgreSQL
+Status: Backend Progress: 20%
 
-Status:
-Backend Progress: 20%
-
-## Lesson 12
-Completed:
+## Lesson 12 : Completed:
 - Repository Layer
-Backend Progress:
-25%
+Backend Progress: 25%
 
-## Lesson 13
-Completed:
+## Lesson 13 : Completed:
 - Service Layer
 - Constructor Injection
 - Dependency Injection
-Backend Progress:
-30%
+Backend Progress : 30%
+
+## Lesson 14 : Completed
+- Controller Layer
+- GET /api/v1/products
+Backend Progress : 35%
+
+## Lesson 15 : Completed:
+- POST API
+- Create Product
+- Save to Database
+Backend Progress: 40%
+
+## Lesson 16 : Completed:
+- GET by ID
+- Optional
+- Path Variables
+Backend Progress: 45%
+
+## Lesson 17 : Completed
+- Custom Exception
+- Global Exception Handler
+- 404 Response
+Backend Progress: 50%
+
+## Lesson 18 : Completed:
+- Bean Validation
+- @Valid
+- Input Constraints
+Backend Progress: 55%
+
+## Lesson 19: Completed
+- Global Validation Exception Handling
+- Standardized Validation Response
+Backend Progress: 60%
+
+## Lesson 20 : Completed
+- DTO Package
+- ProductRequestDTO
+- ProductResponseDTO
+Backend Progress : 65%
+
+## Lesson 21 Completed
+- ProductMapper
+- DTO Mapping
+- Service Refactoring
+Backend Progress : 70%
+
+## Lesson 22 Completed
+- PUT API
+- DELETE API
+Backend Progress 75%
+
+## Lesson 22A
+Completed:
+- DTOs across all CRUD endpoints
+- Java Streams for list mapping
+- Method References
+Backend Progress: 78%
+
+## Lesson 23 : Completed
+- Pagination
+- Pageable
+- PageRequest
+Backend Progress : 80%
+
+## Lesson 24
+Completed
+- Dynamic sorting
+- Pagination + Sorting
+Backend Progress : 83%
+
+## Lesson 25
+Completed:
+- Product search
+- Derived Query Methods
+- Search + Pagination + Sorting
+Backend Progress: 87%
+
+## Lesson 26 : Completed:
+- Price range filtering
+Backend Progress: 90%
+
+## Lesson 27
+Completed:
+- Introduced JPA Specifications
+- Created ProductSpecification
+- Added dynamic query building foundation
+Backend Progress: 92%
+
+## Lesson 28
+Completed:
+- Dynamic Specifications
+- Quantity filtering
+- Multi-filter search
+Backend Progress: 94%
+
+## Lesson 29
+Completed:
+- ProductSearchRequest DTO
+Backend Progress: 95%
+
+## Lesson 30
+Completed
+- Category Entity
+- Entity Relationships
+- Foreign Keys
+Backend Progress: 96%
+
+## Lesson 31
+Completed:
+- Category CRUD module
+Backend Progress: 97%
+
+Lesson 32 Completed ✅
+Major Milestone Achieved
+- Real entity relationships
+- Foreign keys
+- Business rule enforcement
+- Nested DTOs
+- Referential integrity
+
+## Lesson 33
+- Started Supplier Module
+- Added Supplier entity
+- Database table created
+
+## Lesson 33 - Part 3
+- Created SupplierRequestDTO
+- Created SupplierResponseDTO
+- Updated ProductRequestDTO with supplierId
+- Updated ProductResponseDTO with supplier summary
+
+## Lesson 33
+- Added Supplier module
+- Created Supplier CRUD APIs
+- Linked Product with Supplier
+- Added SupplierMapper
+- Added duplicate validations
+- Prevented deletion of suppliers with linked products
+
+## Lesson 34
+- Added Supplier search endpoint
+- Implemented SupplierSpecification filters
+- Added pagination and sorting
+- Added dynamic search by company, city and status
+
+## Lesson 35
+- Added Dashboard module
+- Dashboard summary API
+- Product count
+- Category count
+- Supplier count
+- Low stock product count
+
+## Lesson 36 - Part 1
+- Created Customer entity
+- Added Customer repository
+- Added Customer DTOs
+- Added Customer exceptions
+
+## Lesson 36 - Part 2
+- Implemented CustomerMapper
+- Implemented CustomerService
+- Implemented CustomerController
+- Added Customer CRUD APIs
+- Added duplicate email and phone validation
+
+
