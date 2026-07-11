@@ -1,44 +1,68 @@
-import { Box, List, ListItemButton, ListItemText } from "@mui/material";
-import { Link } from "react-router-dom";
+import {
+    Box,
+    List,
+    ListItemButton,
+    ListItemIcon,
+    ListItemText
+} from "@mui/material";
+
+import { NavLink } from "react-router-dom";
+
+import { navigationItems } from "../../constants/navigation";
 
 function Sidebar() {
+
     return (
-        <Box sx={{ width: 220 }}>
+
+        <Box
+            sx={{
+                width: 240,
+                borderRight: "1px solid #ddd",
+                minHeight: "calc(100vh - 64px)"
+            }}
+        >
 
             <List>
 
-                <ListItemButton component={Link} to="/">
-                    <ListItemText primary="Dashboard" />
-                </ListItemButton>
+                {navigationItems.map(item => {
 
-                <ListItemButton component={Link} to="/products">
-                    <ListItemText primary="Products" />
-                </ListItemButton>
+                    const Icon = item.icon;
 
-                <ListItemButton component={Link} to="/categories">
-                    <ListItemText primary="Categories" />
-                </ListItemButton>
+                    return (
 
-                <ListItemButton component={Link} to="/suppliers">
-                    <ListItemText primary="Suppliers" />
-                </ListItemButton>
+                        <ListItemButton
+                            key={item.path}
+                            component={NavLink}
+                            to={item.path}
+                            sx={{
+                                "&.active": {
+                                    backgroundColor: "#e3f2fd"
+                                }
+                            }}
+                        >
 
-                <ListItemButton component={Link} to="/customers">
-                    <ListItemText primary="Customers" />
-                </ListItemButton>
+                            <ListItemIcon>
 
-                <ListItemButton component={Link} to="/inventory">
-                    <ListItemText primary="Inventory" />
-                </ListItemButton>
+                                <Icon />
 
-                <ListItemButton component={Link} to="/reports">
-                    <ListItemText primary="Reports" />
-                </ListItemButton>
+                            </ListItemIcon>
+
+                            <ListItemText
+                                primary={item.text}
+                            />
+
+                        </ListItemButton>
+
+                    );
+
+                })}
 
             </List>
 
         </Box>
+
     );
+
 }
 
 export default Sidebar;

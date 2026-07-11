@@ -9,6 +9,7 @@ import SupplierPage from "../pages/suppliers/SupplierPage";
 import CustomerPage from "../pages/customers/CustomerPage";
 import InventoryPage from "../pages/inventory/InventoryPage";
 import ReportPage from "../pages/reports/ReportPage";
+import LoginPage from "../pages/auth/LoginPage";
 
 function AppRouter() {
 
@@ -17,7 +18,10 @@ function AppRouter() {
         <BrowserRouter>
 
             <Routes>
-
+<Route
+    path="/login"
+    element={<LoginPage />}
+/>
                 <Route element={<MainLayout />}>
 
                     <Route path="/" element={<DashboardPage />} />
